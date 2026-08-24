@@ -26,7 +26,17 @@
 <img width="1423" height="1060" alt="{CBE10270-85DF-4629-A740-42D657EB5EC3}" src="https://github.com/user-attachments/assets/f1db2985-facb-4554-860f-adb7b8700ac3" />
 
 ***
+<img width="1422" height="1068" alt="{C70385C8-B9C0-4203-93D6-F834A9000BAD}" src="https://github.com/user-attachments/assets/f919cb46-a501-4fe4-813b-d2b0b8575ae1" />
 
+***
+<img width="1425" height="1061" alt="{A9714359-4BB5-4AEF-A713-D1C88A07A99B}" src="https://github.com/user-attachments/assets/3961c685-6b1c-4904-964e-5533d311f93b" />
+
+***
+<img width="1427" height="1070" alt="{FA863EA9-866C-4C2A-A38E-4D6D79B962C2}" src="https://github.com/user-attachments/assets/dc3b0f04-d342-4529-b919-f347f0d87838" />
+
+***
+
+* end at slide 23
 
 
 
