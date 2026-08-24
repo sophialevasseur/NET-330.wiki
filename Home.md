@@ -2,7 +2,7 @@
 ## Weekly Topics
 | Week | Topic | 
 | - | - |
-| 1️⃣ | - |
+| 1️⃣ | IP Addressing Review |
 | 2️⃣ | - |
 | 3️⃣ | - |
 | 4️⃣  | - |
