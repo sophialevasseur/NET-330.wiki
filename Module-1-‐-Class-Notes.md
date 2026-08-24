@@ -38,7 +38,10 @@
 
 * end at slide 23
 
-
+* Catalyst 3750
+* how to reset password 1841 router
+- You need a serial cable and a laptop
+* Plug serial cord into console port
 
 
 
