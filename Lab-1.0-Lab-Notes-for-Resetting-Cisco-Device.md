@@ -1,6 +1,6 @@
 # Resetting Password on a Cisco 1841 Router
 
-## Devices:
+### Devices, Hardware, & Software Used:
 * Console Cable
   * rj45 connector (serial cable)
   * usb cable
@@ -20,9 +20,25 @@
 2. Open PuTTY and set the following settings: 
     
      > Port -> COM port number
-     >
-3. k
-4. 
+     
+     > Connection Type -> Serial
+
+     > Serial Line -> COM#
+
+3. Click open to start the connection to the router. 
+
+## Disrupt the connection
+1. With an active PuTTY session open, turn the router off and then back on. 
+2. While the router is powering back on, hold the mode key down until fully powered on. 
+3. Click the break key on the keyboard within a minute of the router being booted up to enter ROMMON prompt. 
+
+## Change the preset startup config
+1. Type `confreg 0x2142` in the ROMMON prompt to tell the device to ignore the saved startup config. 
+2. Type reset to reboot the router with a blank configuration. 
+
+
+
+
 
 
 
@@ -35,4 +51,5 @@
 # Resources
 * [how to reset cisco router 1841 password
 ](https://community.cisco.com/t5/switching/how-to-reset-cisco-router-1841-password/td-p/2065749)
-* [text](url)
+* [Connect PuTTY with Cisco Router using Console Cable | Change PuTTY Text Color/ Font Size (CCNA)
+](https://www.youtube.com/watch?v=WQeAe8_vbLI&t=27s)
