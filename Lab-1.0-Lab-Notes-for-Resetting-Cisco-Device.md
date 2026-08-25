@@ -34,16 +34,19 @@
 
 ## Change the preset startup config
 1. Type `confreg 0x2142` in the ROMMON prompt to tell the device to ignore the saved startup config. 
-2. Type reset to reboot the router with a blank configuration. 
+2. Type `reset` to reboot the router with a blank configuration. 
 
+## Loading the config and changing the password
+1. On the reboot, when the router asks if you want to use the initial setup type `no`. 
+2. To get to the Router prompt press enter, then type `enable` to enter EXEC mode.
+3. To load original settings and user config run `copy startup-config running-config`.
+4. Enter global configurations mode by typing `configure terminal`.
+5. Change your password with `enable secret new-password`
 
-
-
-
-
-
-
-
+## Restore Boot Register and Save
+1. Switch the config so it doesnt ignore the startup `config-register 0x2102`. 
+     * If this is skipped it will just boot up as a new router. 
+2. Save new config by typing `write memory`.
 
 # Resetting Password on a Cisco 3750 Switch
 * 
@@ -53,3 +56,6 @@
 ](https://community.cisco.com/t5/switching/how-to-reset-cisco-router-1841-password/td-p/2065749)
 * [Connect PuTTY with Cisco Router using Console Cable | Change PuTTY Text Color/ Font Size (CCNA)
 ](https://www.youtube.com/watch?v=WQeAe8_vbLI&t=27s)
+* [How to Password Reset a New Cisco Switch or Router
+](https://www.youtube.com/watch?v=VS3Fre1WcYc)
+
