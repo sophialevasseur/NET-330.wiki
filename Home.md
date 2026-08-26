@@ -1,7 +1,7 @@
 # NET-330 Wiki
 ## Weekly Topics
 | Week | Topic | 
-| - | - | - |
+| - | - |  
 | 0️⃣1️⃣ | IP Addressing Review | 
 | 0️⃣2️⃣ | - |
 | 0️⃣3️⃣ | - |
