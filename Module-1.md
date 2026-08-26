@@ -9,6 +9,6 @@
 * [Week 1 - Required Reading](url)
 
 ## Labs & Assignments
-* [text](url)
-* [text](url)
-* [text](url)
+* [Lab 1.0 Lab Notes for Resetting Cisco Device](url)
+* [Lab 1-3: Packet Tracer Review-Class Lab](url)
+* [Assignment 1-1: IP Addressing Assignment](url)
