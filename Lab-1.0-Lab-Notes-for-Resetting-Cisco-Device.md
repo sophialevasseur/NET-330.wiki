@@ -7,6 +7,9 @@
 * Cisco 1841 Router
 * PuTTY.exe
 
+### Advice for someone who hasn't done this before: 
+* Watch a video first and look into documentation before starting for an easy reset. 
+
 ## Hardware: 
 1. Plug the serial cord into the console port on the router and the USB cord into the monitor. 
 2. Flip the Router on. 
@@ -49,7 +52,7 @@
 2. Save new config by typing `write memory`.
 
 # Resetting Password on a Cisco 3750 Switch
-* 
+... 
 
 # Resources
 * [how to reset cisco router 1841 password
