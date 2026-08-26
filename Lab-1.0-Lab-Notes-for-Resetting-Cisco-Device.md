@@ -51,8 +51,6 @@
      * If this is skipped it will just boot up as a new router. 
 2. Save new config by typing `write memory`.
 
-# Resetting Password on a Cisco 3750 Switch
-... 
 
 # Resources
 * [how to reset cisco router 1841 password
