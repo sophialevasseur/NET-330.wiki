@@ -1,8 +1,8 @@
 # NET-330 Wiki
 ## Weekly Topics
-| Week | Topic | 
-| - | - |  
-| 0️⃣1️⃣ | IP Addressing Review | 
+| Week | Topic | Link |
+| - | - |  - |
+| 0️⃣1️⃣ | IP Addressing Review | [Mod 1](url)
 | 0️⃣2️⃣ | VSLM |
 | 0️⃣3️⃣ | Enterprise DHCP |
 | 0️⃣4️⃣  | - |
