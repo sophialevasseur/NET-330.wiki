@@ -12,11 +12,11 @@
 | 0️⃣8️⃣  | - | [Mod 8](https://github.com/sophialevasseur/NET-330/wiki/Module-8) |
 | 0️⃣9️⃣  | - | [Mod 9](https://github.com/sophialevasseur/NET-330/wiki/Module-8) |
 | 1️⃣0️⃣  | - | [Mod 10](https://github.com/sophialevasseur/NET-330/wiki/Module-10) |
-| 1️⃣1️⃣ | - | [Mod 11](url) |
-| 1️⃣2️⃣ | - | [Mod 12](url) |
-| 1️⃣3️⃣  | - | [Mod 13](url) |
-| 1️⃣4️⃣  | - | [Mod 14](url) |
-| 1️⃣5️⃣  | - | [Mod 15](url) |
+| 1️⃣1️⃣ | - | [Mod 11](https://github.com/sophialevasseur/NET-330/wiki/Module-11) |
+| 1️⃣2️⃣ | - | [Mod 12](https://github.com/sophialevasseur/NET-330/wiki/Module-12) |
+| 1️⃣3️⃣  | - | [Mod 13](https://github.com/sophialevasseur/NET-330/wiki/Module-13) |
+| 1️⃣4️⃣  | - | [Mod 14](https://github.com/sophialevasseur/NET-330/wiki/Module-14) |
+| 1️⃣5️⃣  | - | [Mod 15](https://github.com/sophialevasseur/NET-330/wiki/Module-15) |
 
 
 
