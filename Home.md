@@ -2,7 +2,7 @@
 ## Weekly Topics
 | Week | Topic | Link |
 | - | - |  - |
-| 0️⃣1️⃣ | IP Addressing Review | [Mod 1](https://github.com/sophialevasseur/NET-330/wiki/Week-1)
+| 0️⃣1️⃣ | IP Addressing Review | [Mod 1](https://github.com/sophialevasseur/NET-330/wiki/Module-1)
 | 0️⃣2️⃣ | VSLM | [Mod 2](https://github.com/sophialevasseur/NET-330/wiki/Module-2) |
 | 0️⃣3️⃣ | Enterprise DHCP | [Mod 3](https://github.com/sophialevasseur/NET-330/wiki/Module-3) |
 | 0️⃣4️⃣  | - | [Mod 4](https://github.com/sophialevasseur/NET-330/wiki/Module-4) |
