@@ -9,6 +9,6 @@
 * [Week 1 - Required Reading](url)
 
 ## Labs & Assignments
-* [Lab 1.0 Lab Notes for Resetting Cisco Device](url)
+* [Lab 1.0 Lab Notes for Resetting Cisco Device](https://github.com/sophialevasseur/NET-330/wiki/Lab-1.0-Lab-Notes-for-Resetting-Cisco-Device)
 * [Lab 1-3: Packet Tracer Review-Class Lab](url)
 * [Assignment 1-1: IP Addressing Assignment](url)
