@@ -1,3 +1,5 @@
+## [Module 1](https://github.com/sophialevasseur/NET-330/wiki/Module-1)
+
 # Sending a letter vs sending a packet
 <img width="1422" height="1068" alt="{FF29A3C3-0A5B-417F-8CE8-9CB93FF6F4F9}" src="https://github.com/user-attachments/assets/447cbadb-db26-4d6c-898e-c29ebc095b84" />
 
