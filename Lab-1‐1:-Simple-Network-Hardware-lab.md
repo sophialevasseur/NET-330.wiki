@@ -1,15 +1,34 @@
 ### Simple Network - Hardware Lab
 * In class, working in groups, we will build the following
-
 ***
 
 
 ***
+
+# In class Notes: 
+* Boot into Kali using one of the flash drives
+* plug into a computer and restart
+* On reboot, click the escape key to open the kali screen
+* Select Live System
+
+* Open terminal and run this command to open a nano file
+    * sudo nano /etc/network/interfaces
+> `auto eth0`
+
+> `iface eth0 inet statistic`
+
+> `address 192.168.1.0 (skiff ip)`
+
+> `gateway <default gateway)`
+
+** When we cange from one router to another, make sure you switch the eth cables. 
 
 ### Equipment:
 * 1841 router will be an 1841 router!
 * 2960 switches can be small Netgear switches for simplicity
 * Laptop/server can be Foster Workstations booted to Kali Linux Thumbdrives 
+
+# Hardware Config: 
 
 ### Connections: 
 1. Use ethernet cables to connect gear
