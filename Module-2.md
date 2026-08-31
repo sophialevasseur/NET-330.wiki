@@ -9,6 +9,6 @@
 * [-](url)
 
 ## Labs & Assignments
-* [text](url)
+* [Lab 1-1: Simple Network Hardware lab](url)
 * [text](url)
 * [text](url)
