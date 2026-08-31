@@ -1,3 +1,9 @@
+# Lab instructions
+***
+<img width="502" height="305" alt="{13F2E9EC-2320-42A6-A534-A26E062CCEFF}" src="https://github.com/user-attachments/assets/34ccd334-7ca3-492a-834a-0b8e8511c96c" />
+
+***
+
 ### Set up: 
 * Open up Packet Tracer and drag the following onto the workspace:
 
