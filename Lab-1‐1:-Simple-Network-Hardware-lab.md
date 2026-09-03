@@ -1,3 +1,5 @@
+## [Module 2](https://github.com/sophialevasseur/NET-330/wiki/Module-2)
+
 ### Simple Network - Hardware Lab
 * In class, working in groups, we will build the following
 ***
