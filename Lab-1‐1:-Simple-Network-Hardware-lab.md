@@ -67,6 +67,12 @@
 
 **_Submit_**: screenshot of successful ping
 
+***
+<img width="286" height="224" alt="image" src="https://github.com/user-attachments/assets/63720a2d-b78e-47e8-b504-943e38d8152c" />
+
+***
+
+
 ### Practice Saving Router config
 1. From exec mode (not config mode)
 2. copy running-config startup-config
