@@ -3,7 +3,7 @@
 ### Simple Network - Hardware Lab
 * In class, working in groups, we will build the following
 ***
-
+<img width="576" height="381" alt="image" src="https://github.com/user-attachments/assets/d21ab65b-4a48-4c5b-a873-820911782d7e" />
 
 ***
 
