@@ -2,16 +2,6 @@
 * Class lab to Design Network for a School and Build in Packet Tracer.
 * For this lab, your assigned network is: 10.9.0.0/16 where x is the number of the day you were born.
 
-| VLAN | VLAN NAME | Hosts Needed | Network | Net Mask | Router Address |
-| - | - | - | - | - | - |
-| 200 | Stu-Wireless | 1024 | 10.9.23.0 | /21 | 10.9.23.1 |
-| 210 | Fs Wireless | 650 | 10.9.31.0 | /22 | 10.9.31.1 |
-| 110 | Student | 450 | 10.9.34.0 | /23 | 10.9.34.1 |
-| 1 | Management | 250 | 10.9.36.0 | /24 | 10.9.36.1 |
-| 100 | Fac Staff | 200 | 10.9.37.0 | /24 | 10.9.37.1 |
-| 140 | Stulab2 | 65 | 10.9.38.0 | /25 | 10.9.38.1 |
-| 130 | Stulab1 | 35 | 10.9.38.128 | /26 | 10.9.38.129 |
-
 | VLAN | VLAN NAME | Hosts Needed | Network | Net Mask | Range | Router Address |
 | - | - | - | - | - | - | - |
 | 200 | Stu-Wireless | 1024 | 10.23.0.0 | /21 | 10.23.0.1 - 10.23.7.254 | 10.23.0.1 |
@@ -30,25 +20,41 @@
    * 100 (Facstaff) and 110 (student) to all
    * 130 (Lab1) in East-02 switch only
    * 140 (Lab2) in West-02 switch only
+***
+<img width="580" height="416" alt="image" src="https://github.com/user-attachments/assets/882bc74c-4d35-4f38-998d-e3a5cd0be448" />
+
+***
+
 * All edge switches assigned VLAN 100 (FacStaff) on ports 4-12 
 * All edge switches assigned VLAN 110 (Student) on ports 13-20
 * East-Edge-02 assigned VLAN 130 (Lab1) on ports 21-24
 * West-Edge-02 assigned VLAN 140 (Lab2) on ports 21-24
+
 
 * Useful Commands:
     > `(config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)`
 
     > `(config-if-range)switchport access vlan x (defines the vlan for all ports in the range)`
 
+***
+<img width="597" height="403" alt="image" src="https://github.com/user-attachments/assets/dbfd1bdc-abc2-41ca-abc6-4d50d28c37fa" />
+
+***
+
 * Configure End User Devices
    * Assign FacStaff PC's IP's from VLAN 100 (make sure netmask and gateway are correct)
    * Assign Student PC's IP's from VLAN 110
    * Assign Lab PC's appropriate IP's
 * Connect Devices to Edge Switch
-   * Connect devices with Copper to appropriate ports
+   * Connect devices with Copper to appropriate ports as previously assigned by vlan
 * Verification that Step 1 is complete:
    * Ping devices on same vlan and same switch
    * Not able to ping different vlans or different switch
+
+***
+<img width="416" height="226" alt="image" src="https://github.com/user-attachments/assets/57294f4d-7526-45ea-b9ee-973f765f7ac1" />
+
+***
 
 ## 2. Configure Trunking
 * Configure trunk ports for Core switches
@@ -56,6 +62,15 @@
    * Configure FastEthernet 0/1 and 0/2 as trunk ports for the appropriate vlans
    * Configure trunk ports for Edge switches
 * Configure FastEthernet 0/1 as trunk port for the appropriate vlans
+
+***
+<img width="432" height="291" alt="image" src="https://github.com/user-attachments/assets/2cf0722d-b3d4-465a-b6aa-d374306b8381" />
+
+***
+<img width="603" height="419" alt="image" src="https://github.com/user-attachments/assets/77b7f42b-bcec-4bfb-84fe-573957f217e1" />
+
+***
+
 
 ## 3. Connect Edge Switches to Core
    * Create Cross-over cable connection between edge switch and core switch trunk ports
@@ -78,6 +93,12 @@
 
    * NOTE: This only needs to be set on the router-switch acting as the gateway for the vlan
 
+***
+<img width="581" height="271" alt="image" src="https://github.com/user-attachments/assets/4602c52d-777b-4469-ac68-e1d9a8ac5e5d" />
+
+***
+
+
 * Verification: You should now be able to ping between two systems on different VLANs in EAST 
 
 ## 5. Configure East-West Trunk
@@ -86,21 +107,9 @@
 
 * **Verification**: You should be able to ping between all devices!
 
-* LAB Submission: Working Packet Tracer File
+***
+<img width="746" height="502" alt="image" src="https://github.com/user-attachments/assets/0dd46ffe-ab84-4eeb-8960-146cf55fd979" />
 
 ***
 
-# Tech Journal Requirements: 
-
-## Command list:
-
-## Commands to navigate different modes on a Cisco Switch/Router (enable, config t...) and how you know what mode you are in
-
-
-## Commands to create VLANS on switch
-
-
-## Setting access and trunk ports on switch
-
-
-## Configure interfaces in "ranges"
+* LAB Submission: Working Packet Tracer File
