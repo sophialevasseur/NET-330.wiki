@@ -6,3 +6,27 @@
    3. For each issue, also write a paragraph or more on defensive measures that can reduce the risk.
    4. Use references to support your findings
 * Format: 12-point, one-inch margin word document with proper APA citations.
+
+# Potential Security Issue 1: _**Spoofing**_
+### Write a paragraph or more describing the vulnerability/risk and how an attacker could exploit it.
+...
+
+### Write a paragraph or more on defensive measures that can reduce the risk.
+...
+
+# Potential Security Issue 2: _**Man-in-the-middle attack**_
+### Write a paragraph or more describing the vulnerability/risk and how an attacker could exploit it.
+...
+
+### Write a paragraph or more on defensive measures that can reduce the risk.
+...
+
+# Potential Security Issue 3: 
+### Write a paragraph or more describing the vulnerability/risk and how an attacker could exploit it.
+...
+
+### Write a paragraph or more on defensive measures that can reduce the risk.
+...
+
+# Resources: 
+* [text](https://www.akamai.com/glossary/what-is-dhcp)
