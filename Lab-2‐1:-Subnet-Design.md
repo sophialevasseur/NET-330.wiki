@@ -12,6 +12,16 @@
 | 140 | Stulab2 | 65 | 10.9.38.0 | /25 | 10.9.38.1 |
 | 130 | Stulab1 | 35 | 10.9.38.128 | /26 | 10.9.38.129 |
 
+| VLAN | VLAN NAME | Hosts Needed | Network | Net Mask | Range | Router Address |
+| - | - | - | - | - | - | - |
+| 200 | Stu-Wireless | 1024 | 10.23.0.0 | /21 | 10.23.0.1 - 10.23.7.254 | 10.23.0.1 |
+| 210 | Fs Wireless | 650 | 10.23.8.0 | /22 | 10.23.8.1 - 10.23.11.254 | 10.23.8.1 |
+| 110 | Student | 450 | 10.23.12.0 | /23 | 10.23.12.1 - 10.23.13.254 | 10.23.12.1 |
+| 1 | Management | 250 | 10.23.14.0 | /24 | 10.23.14.1 - 10.23.14.254 | 10.23.14.1 |
+| 100 | Fac Staff | 200 | 10.23.15.0 | /24 | 10.23.15.1 - 10.23.15.254 | 10.23.15.1 |
+| 140 | Stulab2 | 65 | 10.23.16.0 | /25 | 10.23.16.1 - 10.23.16.126 | 10.23.16.1 |
+| 130 | Stulab1 | 35 | 10.23.16.128 | /26 | 10.23.16.129 - 10.23.16.190 | 10.23.16.129 |
+
 ## Start Building Network in Packet Tracer
 * Once your address design is approved, start configuring the network as started in the following Packet Tracer File
 ## 1. Edge Configuration - use the following guidelines: **Configure Edge Switches**
