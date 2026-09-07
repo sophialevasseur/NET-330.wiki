@@ -5,6 +5,6 @@
 
 ## Labs & Assignments
 * [Assignment 3-1: DHCP Security Assignment](https://github.com/sophialevasseur/NET-330/wiki/Assignment-3%E2%80%901:-DHCP-Security-Assignment)
-* [Lab 3-1 DHCP Capture](url)
+* [Lab 3-1 DHCP Capture](https://github.com/sophialevasseur/NET-330/wiki/Lab-3%E2%80%901-DHCP-Capture)
 * [Lab 3-2 - Lab Prep](url)
 * [Lab 3-3 DHCP Server in Packet Tracer](url)
