@@ -1,7 +1,7 @@
 # Enterprise DHCP
 
 ## Class Activities
-* [Class Lab 3-1: Simple DHCP Relay Hardware Lab](url)
+* [Class Lab 3-1: Simple DHCP Relay Hardware Lab](https://github.com/sophialevasseur/NET-330/wiki/Class-Lab-3%E2%80%901:-Simple-DHCP-Relay-Hardware-Lab)
 
 ## Labs & Assignments
 * [Assignment 3-1: DHCP Security Assignment](url)
