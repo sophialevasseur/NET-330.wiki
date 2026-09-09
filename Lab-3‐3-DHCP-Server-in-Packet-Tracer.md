@@ -101,5 +101,21 @@ _**LAB2:**_
 
 ***
 
+## 5. Configure Clients to use DHCP
+1. Go into the configuration on your Admin, Student, and Lab Workstations, Laptops and change the Gateway from static to DHCP
+2. Your devices should get DHCP addresses
 
+***
+<img width="520" height="194" alt="image" src="https://github.com/user-attachments/assets/2ee72744-28fd-4a44-9669-4c1fc8eaae1c" />
+
+***
+
+3. All of your systems should be able to ping each other.
+
+***
+<img width="573" height="311" alt="image" src="https://github.com/user-attachments/assets/7538247d-28ac-4192-bc70-453ea4436c0f" />
+
+***
+
+4. When complete - submit your Packet Tracer file
 
