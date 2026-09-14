@@ -66,8 +66,11 @@ Backbone (future) | 50 | 192.168.50.0/24 |  
    * This defines how the packets are “tagged”
 * Enter config mode - `conf t`
 * Select the interface you want to configure as a trunk:
-   * interface gigabitethernet 0/1
-   * 
+   * `interface gigabitethernet 0/1`
+* Since we are doing this lab on packet tracer we do not need to worry about encapsulation but the command is below for future reference: 
+   * `switchport trunk encapsulation dot1q`
+* Set the port mode: 
+   * `switchport mode trunk`
 
 * Save Configuration
 ## 4. Configure North and South edge switches
