@@ -43,30 +43,31 @@ Backbone (future) | 50 | 192.168.50.0/24 |  
 
 ## 3. Configure your group’s MLS (MultiLayer Switch)
 1. Set hostname to proper name (e.g. “hostname West-MLS”)
-   * In the CLI Enter privileged EXEC mode by typing `enable`
-   * Enter global configuration mode by typing `configure terminal` OR `conf t`
-   * Set the hostname using the hostname command followed by your desired name
-      * `hostname NEWHOSTNAMEHERE`
+* In the CLI Enter privileged EXEC mode by typing `enable`
+* Enter global configuration mode by typing `configure terminal` OR `conf t`
+* Set the hostname using the hostname command followed by your desired name
+   * `hostname NEWHOSTNAMEHERE`
 2. Needs layer 3 (ip routing)
-   * In your CLI ensure you are in config mode, look at previous steps if not
-   * By default, multilayer switches operate at Layer 2 and have IP routing disabled, so we need to enable it. 
-      * `ip routing`
-* Define appropriate VLANs (no GUI - so need to do from CLI)
-   * You will first need to create the VLAN: 
-      * `vlan VLANNUMBERHERE`
-      * `name VLANNAMEHERE`
-* Create appropriate VLAN interfaces to act as the default gateway for the Distribution Area VLANs
-   * You will then create and configure the SVI
-      * `interface vlan VLANNUMBERHERE`
-      * `ip address IPADDRESS SUBNETMASK`
-      * `no shutdown`
-* Configure trunk ports to the edge switches
-   * Before setting switchport trunk mode, you need to configure the “encapsulation” 
-   * On each trunk port, “switchport trunk encapsulation dot1q”
-      * This defines how the packets are “tagged”
-***
-IDK
-***
+* In your CLI ensure you are in config mode, look at previous steps if not
+* By default, multilayer switches operate at Layer 2 and have IP routing disabled, so we need to enable it. 
+   * `ip routing`
+3. Define appropriate VLANs (no GUI - so need to do from CLI)
+* You will first need to create the VLAN: 
+   * `vlan VLANNUMBERHERE`
+   * `name VLANNAMEHERE`
+4. Create appropriate VLAN interfaces to act as the default gateway for the Distribution Area VLANs
+* You will then create and configure the SVI
+   * `interface vlan VLANNUMBERHERE`
+   * `ip address IPADDRESS SUBNETMASK`
+   * `no shutdown`
+5. Configure trunk ports to the edge switches
+* Before setting switchport trunk mode, you need to configure the “encapsulation” 
+* On each trunk port, “switchport trunk encapsulation dot1q”
+   * This defines how the packets are “tagged”
+* Enter config mode - `conf t`
+* Select the interface you want to configure as a trunk:
+   * interface gigabitethernet 0/1
+   * 
 
 * Save Configuration
 ## 4. Configure North and South edge switches
