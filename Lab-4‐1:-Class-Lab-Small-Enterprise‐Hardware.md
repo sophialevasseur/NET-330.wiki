@@ -47,6 +47,7 @@ Backbone (future) | 50 | 192.168.50.0/24 |  
 * Enter global configuration mode by typing `configure terminal` OR `conf t`
 * Set the hostname using the hostname command followed by your desired name
    * `hostname NEWHOSTNAMEHERE`
+
 2. Needs layer 3 (ip routing)
 * In your CLI ensure you are in config mode, look at previous steps if not
 * By default, multilayer switches operate at Layer 2 and have IP routing disabled, so we need to enable it. 
@@ -73,12 +74,55 @@ Backbone (future) | 50 | 192.168.50.0/24 |  
    * `switchport mode trunk`
 
 * Save Configuration
+
+### West-Clinc
+***
+<img width="676" height="594" alt="image" src="https://github.com/user-attachments/assets/e87d3b3a-5933-4197-b26d-69be26b88c88" />
+
+***
+
+### West-Admin
+***
+<img width="416" height="204" alt="image" src="https://github.com/user-attachments/assets/e70e1e6a-bead-426a-a3cd-feb963f8180f" />
+
+***
+
+### Central-Clinic
+***
+<img width="442" height="275" alt="image" src="https://github.com/user-attachments/assets/3cb884fb-2d26-453d-8d90-1bd20cd8296c" />
+
+***
+### Central-Admin
+*** 
+<img width="437" height="208" alt="image" src="https://github.com/user-attachments/assets/32fbcb12-dd06-4696-9320-a430c0f8ef1c" />
+
+***
+
+### East-Clinic
+***
+<img width="428" height="260" alt="image" src="https://github.com/user-attachments/assets/b177c4cc-caf7-4e53-8df7-ed56509ccfed" />
+
+***
+
+### East-Admin
+*** 
+<img width="416" height="211" alt="image" src="https://github.com/user-attachments/assets/d7bb032f-b9f3-48c5-a71e-1813a19a9241" />
+
+***
 ## 4. Configure North and South edge switches
-   * Set hostname to proper name (e.g. “hostname North-West-Wing-SW”)
-   * Define appropriate VLANs
-   * Assign access ports so that there are interfaces for both VLANs on switch
-   * Configure Trunk Ports
-   * Save Configuration
+1. Set hostname to proper name (e.g. “hostname North-West-Wing-SW”)
+* In the CLI, Type `enable` to enter privileged EXEC mode
+* run `conf t` to enter config mode
+* Set the hostname by running the command `hostname NEWHOSTNAME`
+* `exit`
+
+2. Define appropriate VLANs
+* 
+
+
+3. Assign access ports so that there are interfaces for both VLANs on switch
+4. Configure Trunk Ports
+5. Save Configuration
 ## 5. Attach PC’s to edge switches
    * Use Foster workstations booted to Kali
    * Set the proper IP and Subnet Mask
