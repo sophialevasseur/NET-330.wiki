@@ -111,18 +111,46 @@ Backbone (future) | 50 | 192.168.50.0/24 |  
 ***
 ## 4. Configure North and South edge switches
 1. Set hostname to proper name (e.g. “hostname North-West-Wing-SW”)
-* In the CLI, Type `enable` to enter privileged EXEC mode
-* run `conf t` to enter config mode
-* Set the hostname by running the command `hostname NEWHOSTNAME`
-* `exit`
-
 2. Define appropriate VLANs
-* 
-
-
 3. Assign access ports so that there are interfaces for both VLANs on switch
 4. Configure Trunk Ports
 5. Save Configuration
+
+### West Clinic
+***
+<img width="519" height="148" alt="image" src="https://github.com/user-attachments/assets/fd6ab79f-4178-4269-80c5-47f375b2db20" />
+
+***
+### West-Admin
+***
+<img width="523" height="277" alt="image" src="https://github.com/user-attachments/assets/8b938dd2-70e3-43de-9165-5e24a31e16e0" />
+
+***
+
+### Central-Clinic
+***
+<img width="536" height="201" alt="image" src="https://github.com/user-attachments/assets/e7e42177-f6be-48b0-acb6-d80017dd229b" />
+
+***
+### Central-Admin
+*** 
+<img width="527" height="325" alt="image" src="https://github.com/user-attachments/assets/a6c0ec0a-03d8-40eb-b2d0-f6df567b4055" />
+
+***
+
+### East-Clinic
+***
+<img width="520" height="380" alt="image" src="https://github.com/user-attachments/assets/9016bf82-da54-4b09-982d-daadef769632" />
+
+***
+
+### East-Admin
+*** 
+<img width="522" height="429" alt="image" src="https://github.com/user-attachments/assets/cb139af0-2d87-4e93-886e-2573af581d22" />
+
+***
+
+
 ## 5. Attach PC’s to edge switches
    * Use Foster workstations booted to Kali
    * Set the proper IP and Subnet Mask
