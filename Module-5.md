@@ -5,10 +5,7 @@
 * [-](url)
 * [-](url)
 
-## Readings
-* [-](url)
 
 ## Labs & Assignments
-* [text](url)
-* [text](url)
-* [text](url)
+* [Lab 5-1: Small Enterprise-Class Lab](url)
+* [TJ4- Tech Journal Assignment 2](url)
