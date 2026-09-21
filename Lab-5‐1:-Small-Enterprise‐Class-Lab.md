@@ -135,19 +135,25 @@
 ## 🌹5. Configure DHCP Server🌹
 
 ### ⚡Assign DHCP server proper address⚡
-* **North-Core**
-   * Default Gateway: 
-   * Server IP:
-* **South-Core**
-   * Default Gateway:
-   * Server IP:
-* **Data-Center-Core**
-   * Default Gateway:
-   * Server IP:
+* **DHCP**
+   * Default Gateway: 10.20.7.1
+   * Server IP: 10.20.7.10
+   * Subnet: 255.255.255.0
+* Rename server to DHCP-01
 
 ### ⚡Create DHCP pools for the client VLANs
 **Remember to turn DHCP Service "On" in the PT services window**
-* FIGURE OUT CONFIG
+* Go to the Services tab and enable DHCP
+* Change the Start Address of serverPool to 100 in the last octet
+   * serverPool is the Default Pool and cannot be removed.
+   * You will use this pool for VLAN 1 Management.
+* Create a Pool for each of your VLANs
+   * Default gateway 
+   * Leave DNS at 0.0.0.0
+   * Start IP address -the first IP that you want to assign (I suggest starting at 20,50, or 100)
+   * Subnet Mask for that VLAN- get this correct!
+   * Maximum Users - set this close to the requirements in your Subnet Table
+   * TFTP leave at 0.0.0.0
 
 ### ⚡Connect server to Data Center Core switch⚡
 * FIGURE OUT CONFIG
@@ -164,7 +170,7 @@
 ### ⚡Make sure connecting to the correct ports for the VLAN⚡
 ### SCREENSHOT: North PC pinging South PC ❌  
 
-7. 🌹Configure DNS🌹
+## 7. 🌹Configure DNS🌹
 
 ### ⚡Assign appropriate IP address to the DNS server⚡
 ### ⚡Connect to Data-Center-Core⚡
