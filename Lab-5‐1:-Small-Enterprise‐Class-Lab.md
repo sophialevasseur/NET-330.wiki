@@ -2,7 +2,7 @@
 
 # 🌲I. Design🌲
 
-## 1. Plan you IP Address/Subnet scheme:
+## 🌹1. Plan you IP Address/Subnet scheme🌹
 * You will use 10.20.0.0/16 as your base network
 * Create a table for your IP subnets that includes
    * Network Address, Subnet Mask, VLAN ID, Host Ranges, Default Gateway (Router) and DHCP pool ranges
@@ -12,7 +12,7 @@
    * "Visitor" VLAN used by patients and guests (300 IP's)
    * "Office" VLAN used for administrative staff (300 IP's)
    * "Counseling" VLAN used by mental health practice (150 IPs)
-SUBMIT: Subnet Table
+### **SUBMIT**: Subnet Table ✅
 
 | VLAN Name | Network Address | Subnet Mask | CIDR Notation | VLAN ID | Host Ranges | Default Gateway (Router) | DHCP pool ranges | 
 | - | - | - | - | - | - |  - | - |
@@ -22,3 +22,156 @@ SUBMIT: Subnet Table
 | Counceling | 10.20.6.0 | 255.255.255.0 | /24 | 130 | 10.20.6.1 - 10.20.6.254 | 10.20.6.1 | 10.20.6.100 - 10.20.6.150 |
 | Default | 10.20.7.0 | 255.255.255.0 | /24 | 1 | 10.20.7.1 - 10.20.7.254 | 10.20.7.1 | 10.20.7.100 - 10.20.7.150 |
 
+## 🌹2. Design the network in Packet Tracer🌹
+
+* Create Border, Distribution, Core, and Edge boundaries
+* Edge: North Wing switch, South Wing switch, and Counseling Center switch (South Wing):
+   * use 2960's
+* Core: North-Core, South-Core, and Data-Center-Core switches
+   * use 2960's
+   * Add 2 servers to the core - one will be for DNS and one for DHCP
+* Border/Distribution: Hospital Router (Use 3650 Multilayer Switch)
+### **SUBMIT**: Screenshot of Packet Tracer Workspace ✅ 
+<img width="1184" height="810" alt="image" src="https://github.com/user-attachments/assets/85670209-33af-431c-ab77-352e568a31ca" />
+
+# 🌲II. Build🌲
+**Use the 3650 MLS for encapsulation to work**
+## 🌹1. Configure Hospital Router🌹
+
+### ⚡1. Enable Routing⚡
+   * `enable`
+   * `conf t`
+   * `hostname Hospital-Router`
+   * `ip routing`
+   * `end`
+   * `write memory`
+
+### ⚡2. Add VLANs to Router⚡
+   * `vlan VLANNUMBERHERE`
+   * `name VLANNAMEHERE`
+
+### ⚡3. Add IP addresses to VLAN interfaces⚡
+* **Remember VLAN 1 will be "down" by default  on the Router - so need to use the "no shutdown" command**
+   * `interface vlan VLANNUMBERHERE`
+   * `ip address IPADDRESS SUBNETMASK`
+   * `no shutdown`
+
+### 4.⚡Configure trunk ports to connect to core switches⚡
+   * `conf t`
+   * `interface gigabitethernet 0/1`
+   * `switchport trunk encapsulation dot1q`
+   * `switchport mode trunk`
+
+## 🌹2. Configure North-Core Switch🌹 
+### ⚡Add VLANS & Configure Trunk Ports⚡ 
+   * `enable`
+   * `conf t`
+   * `hostname North-Core`
+   * `ip routing`
+   * `end`
+   * `write memory`
+   * `vlan VLANNUMBERHERE`
+   * `name VLANNAMEHERE`
+   * `interface vlan VLANNUMBERHERE`
+   * `ip address IPADDRESS SUBNETMASK`
+   * `no shutdown`
+   * `conf t`
+   * `interface gigabitethernet 0/1`
+   * `switchport trunk encapsulation dot1q`
+   * `switchport mode trunk`
+
+## 🌹3. Configure North Wing Edge Switch🌹
+
+### ⚡Assign 6 ports to Clinic⚡
+   * East-Core-Switch> `enable`
+   * East-Core-Switch# `configure terminal`
+   * East-Core-Switch(config)# `interface range fastEthernet 0/1-6`
+   * East-Core-Switch(config-if)# `switchport mode access`
+   * East-Core-Switch(config-if)# `switchport access vlan 100`
+   * East-Core-Switch(config-if)# `no shutdown`
+   * East-Core-Switch(config-if)# `exit`
+
+### ⚡Assign 4 ports to Visitor⚡
+   * East-Core-Switch> `enable`
+   * East-Core-Switch# `configure terminal`
+   * East-Core-Switch(config)# `interface range fastEthernet 0/7-10`
+   * East-Core-Switch(config-if)# `switchport mode access`
+   * East-Core-Switch(config-if)# `switchport access vlan 110`
+   * East-Core-Switch(config-if)# `no shutdown`
+   * East-Core-Switch(config-if)# `exit`
+
+### ⚡Assign 6 ports to Office⚡
+   * East-Core-Switch> `enable`
+   * East-Core-Switch# `configure terminal`
+   * East-Core-Switch(config)# `interface range fastEthernet 0/11-16`
+   * East-Core-Switch(config-if)# `switchport mode access`
+   * East-Core-Switch(config-if)# `switchport access vlan 120`
+   * East-Core-Switch(config-if)# `no shutdown`
+   * East-Core-Switch(config-if)# `exit`
+
+### ⚡Configure trunk port to connect core switch⚡
+   * `conf t`
+   * `interface gigabitethernet 0/1`
+   * `switchport trunk encapsulation dot1q`
+   * `switchport mode trunk`
+
+## 🌹4. Configure Data-Center-Core switch🌹
+
+### ⚡Only uses VLAN 1 (so minimal config required)⚡
+   * `enable`
+   * `conf t`
+   * `hostname Data-Center-Core`
+   * `ip routing`
+   * `end`
+   * `write memory`
+   * `vlan 1`
+   * `name Default`
+   * `interface vlan 1`
+   * `ip address 10.20.7.1 255.255.255.0`
+
+### ⚡Connect Data-Center-Core to Router (Trunk not required on either side)⚡
+**Use a coper-straight-through cable for connections**
+
+## 🌹5. Configure DHCP Server🌹
+
+### ⚡Assign DHCP server proper address⚡
+* **North-Core**
+   * Default Gateway: 
+   * Server IP:
+* **South-Core**
+   * Default Gateway:
+   * Server IP:
+* **Data-Center-Core**
+   * Default Gateway:
+   * Server IP:
+
+### ⚡Create DHCP pools for the client VLANs
+**Remember to turn DHCP Service "On" in the PT services window**
+* FIGURE OUT CONFIG
+
+### ⚡Connect server to Data Center Core switch⚡
+* FIGURE OUT CONFIG
+
+### ⚡To get DHCP working - don't forget "Helper"⚡
+* FIGURE OUT CONFIG
+
+### SUBMISSION: Screenshot of a PC with proper DHCP address (config page in PT) ❌
+### SUBMISSION Screenshot of PC's on different subnets pinging one another ❌
+
+## 🌹6. Configure clients in North Wing Edge🌹
+
+### ⚡You should now have DHCP working so it should be easy⚡
+### ⚡Make sure connecting to the correct ports for the VLAN⚡
+### SCREENSHOT: North PC pinging South PC ❌  
+
+7. 🌹Configure DNS🌹
+
+### ⚡Assign appropriate IP address to the DNS server⚡
+### ⚡Connect to Data-Center-Core⚡
+### ⚡Enable DNS services⚡
+### ⚡Create A Records for your two servers⚡
+   * ns.station-number-word.com (e.g. ns.twelve.com)
+   * dhcp.station-number-word.com (e.g. dhcp.twelve.com)
+### ⚡Update DHCP server to assign DNS server to clients⚡
+** Verify that clients can resolve server IP's** 
+SUBMIT: Screenshot of successful DNS resolution
