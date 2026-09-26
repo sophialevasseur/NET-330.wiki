@@ -32,7 +32,7 @@
    * Add 2 servers to the core - one will be for DNS and one for DHCP
 * Border/Distribution: Hospital Router (Use 3650 Multilayer Switch)
 ### **SUBMIT**: Screenshot of Packet Tracer Workspace ✅ 
-<img width="1184" height="810" alt="image" src="https://github.com/user-attachments/assets/85670209-33af-431c-ab77-352e568a31ca" />
+<img width="569" height="430" alt="image" src="https://github.com/user-attachments/assets/8764cf15-aa84-4e82-901d-6442dfde9713" />
 
 # 🌲II. Build🌲
 **Use the 3650 MLS for encapsulation to work**
@@ -45,22 +45,38 @@
    * `ip routing`
    * `end`
    * `write memory`
+<img width="344" height="148" alt="image" src="https://github.com/user-attachments/assets/320364f4-0119-4d2b-91ed-252b0e0d7233" />
+
+***
+
 
 ### ⚡2. Add VLANs to Router⚡
    * `vlan VLANNUMBERHERE`
    * `name VLANNAMEHERE`
+<img width="349" height="64" alt="image" src="https://github.com/user-attachments/assets/71b5875d-1156-4ee9-b652-9fc57cfc4866" />
+
+***
+
 
 ### ⚡3. Add IP addresses to VLAN interfaces⚡
 * **Remember VLAN 1 will be "down" by default  on the Router - so need to use the "no shutdown" command**
    * `interface vlan VLANNUMBERHERE`
    * `ip address IPADDRESS SUBNETMASK`
    * `no shutdown`
+<img width="324" height="85" alt="image" src="https://github.com/user-attachments/assets/1a88bf1e-cf72-4d39-8941-30d2e76f5a08" />
+
+***
+
 
 ### 4.⚡Configure trunk ports to connect to core switches⚡
    * `conf t`
    * `interface gigabitethernet 0/1`
    * `switchport trunk encapsulation dot1q`
    * `switchport mode trunk`
+<img width="351" height="133" alt="image" src="https://github.com/user-attachments/assets/96f5ca35-e97a-4972-97c8-b5df80ba652d" />
+
+***
+
 
 ## 🌹2. Configure North-Core Switch🌹 
 ### ⚡Add VLANS & Configure Trunk Ports⚡ 
@@ -155,19 +171,16 @@
    * Maximum Users - set this close to the requirements in your Subnet Table
    * TFTP leave at 0.0.0.0
 
-### ⚡Connect server to Data Center Core switch⚡
-* FIGURE OUT CONFIG
-
-### ⚡To get DHCP working - don't forget "Helper"⚡
-* FIGURE OUT CONFIG
+* Connect server to Data Center Core switch
+* To get DHCP working - don't forget "Helper"
 
 ### SUBMISSION: Screenshot of a PC with proper DHCP address (config page in PT) ❌
 ### SUBMISSION Screenshot of PC's on different subnets pinging one another ❌
 
 ## 🌹6. Configure clients in North Wing Edge🌹
 
-### ⚡You should now have DHCP working so it should be easy⚡
-### ⚡Make sure connecting to the correct ports for the VLAN⚡
+* You should now have DHCP working so it should be easy
+* Make sure connecting to the correct ports for the VLAN
 ### SCREENSHOT: North PC pinging South PC ❌  
 
 ## 7. 🌹Configure DNS🌹
