@@ -184,8 +184,23 @@
 
 * Connect server to Data Center Core switch
 * To get DHCP working - don't forget "Helper"
+   * Router(config)# `interface vlan 100`
+   * Hospital-Router(config-if)# `ip helper-address 10.20.7.10`
 
-### SUBMISSION: Screenshot of a PC with proper DHCP address (config page in PT) ❌
+   * Hospital-Router(config)# `interface vlan 110`
+   * Hospital-Router(config-if)# `ip helper-address 10.20.7.10`
+
+   * Hospital-Router(config)# `interface vlan 120`
+   * Hospital-Router(config-if)# `ip helper-address 10.20.7.10`
+
+   * Hospital-Router(config)# `interface vlan 130`
+   * Hospital-Router(config-if)# `ip helper-address 10.20.7.10`
+<img width="351" height="149" alt="image" src="https://github.com/user-attachments/assets/7802f93e-727b-49dc-b275-22c30eca0ac2" />
+
+
+### SUBMISSION: Screenshot of a PC with proper DHCP address (config page in PT) ✅ 
+<img width="359" height="314" alt="image" src="https://github.com/user-attachments/assets/9ab01895-1b3a-4f72-b14b-f63c5ac5ef7f" />
+
 ### SUBMISSION Screenshot of PC's on different subnets pinging one another ❌
 
 ## 🌹6. Configure clients in North Wing Edge🌹
