@@ -95,6 +95,8 @@
    * `interface gigabitethernet 0/1`
    * `switchport trunk encapsulation dot1q`
    * `switchport mode trunk`
+<img width="331" height="338" alt="image" src="https://github.com/user-attachments/assets/a5207fa8-6751-4fed-a39e-d9add66dea96" />
+
 
 ## 🌹3. Configure North Wing Edge Switch🌹
 
@@ -106,6 +108,7 @@
    * East-Core-Switch(config-if)# `switchport access vlan 100`
    * East-Core-Switch(config-if)# `no shutdown`
    * East-Core-Switch(config-if)# `exit`
+<img width="326" height="86" alt="image" src="https://github.com/user-attachments/assets/c9fd9864-9fb5-4656-86e2-609746026fdf" />
 
 ### ⚡Assign 4 ports to Visitor⚡
    * East-Core-Switch> `enable`
@@ -115,6 +118,8 @@
    * East-Core-Switch(config-if)# `switchport access vlan 110`
    * East-Core-Switch(config-if)# `no shutdown`
    * East-Core-Switch(config-if)# `exit`
+<img width="335" height="79" alt="image" src="https://github.com/user-attachments/assets/01f89d4f-ce9c-4f82-9f8e-a274ecc4ff55" />
+
 
 ### ⚡Assign 6 ports to Office⚡
    * East-Core-Switch> `enable`
@@ -124,6 +129,8 @@
    * East-Core-Switch(config-if)# `switchport access vlan 120`
    * East-Core-Switch(config-if)# `no shutdown`
    * East-Core-Switch(config-if)# `exit`
+<img width="347" height="77" alt="image" src="https://github.com/user-attachments/assets/e4819306-230b-4552-8ad6-ef00fd27c83f" />
+
 
 ### ⚡Configure trunk port to connect core switch⚡
    * `conf t`
