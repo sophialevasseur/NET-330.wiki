@@ -167,6 +167,10 @@
 ### ⚡Create DHCP pools for the client VLANs
 **Remember to turn DHCP Service "On" in the PT services window**
 * Go to the Services tab and enable DHCP
+<img width="530" height="329" alt="image" src="https://github.com/user-attachments/assets/553a090d-02a6-4c62-9ceb-c9199cbc503b" />
+
+***
+
 * Change the Start Address of serverPool to 100 in the last octet
    * serverPool is the Default Pool and cannot be removed.
    * You will use this pool for VLAN 1 Management.
