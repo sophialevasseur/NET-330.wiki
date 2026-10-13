@@ -1,4 +1,4 @@
-## [Module 6](https://github.com/sophialevasseur/NET-330/wiki/_new)
+## [Module 6](https://github.com/sophialevasseur/NET-330/wiki/Module-6)
 
 * In this lab, we will be using Champlain and the CNCS labs as an example for implementing NAT.
 * We will be using the following as a starting file:
