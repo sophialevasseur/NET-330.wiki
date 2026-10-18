@@ -1,14 +1,7 @@
 # TOPIC
 
 ## Class Activities
-* [-](-)
-* [-](url)
-* [-](url)
-
-## Readings
-* [-](url)
+* [Assignment 8 -OSPF Authentication Assignment](-)
 
 ## Labs & Assignments
-* [text](url)
-* [text](url)
-* [text](url)
+* [Lab 8-1B OSPF PT Activity](https://github.com/sophialevasseur/NET-330/wiki/Lab-8%E2%80%901B-OSPF-PT-Activity)
