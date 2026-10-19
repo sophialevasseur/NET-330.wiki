@@ -22,6 +22,23 @@ The router-to-router subnets only have two addresses (/30)
 - and the other router on that network gets the next (only other) useable address.  
 ```
 
+### IP Connections
+| Device | Connection | IP | Subnet | CIDR |
+| - | - | - | - | - |
+| Border to Data Center | gig 0/0 | 10.23.1.1 | 255.255.255.248 | /29 |
+| Data Center to Border | - | - | - | - |
+| Data Center to East | - | - | - | - |
+| Data Center to West | - | - | - | - |
+| - | - | - | - | - |
+| - | - | - | - | - |
+| - | - | - | - | - |
+| - | - | - | - | - |
+| - | - | - | - | - |
+| - | - | - | - | - |
+
+
+
+
 ## 2. Add your name as part of the hostname on each router (e.g. hostname Adam-EastRouter2)
 
 ```
