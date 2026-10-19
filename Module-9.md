@@ -9,6 +9,6 @@
 * [-](url)
 
 ## Labs & Assignments
-* [text](url)
-* [text](url)
+* [9-1 Build-a-Network: Challenge 1](url)
+* [9-2 Build a Network Challenge 2- BGP](url)
 * [text](url)
