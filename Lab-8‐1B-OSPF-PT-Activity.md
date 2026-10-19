@@ -24,19 +24,15 @@ The router-to-router subnets only have two addresses (/30)
 
 ### IP Connections
 | Device | Connection | IP | Subnet | CIDR |
-| - | - | - | - | - |
+| - | - | - | - | - | 
 | Border to Data Center | gig 0/0 | 10.23.1.1 | 255.255.255.248 | /29 |
-| Data Center to Border | - | - | - | - |
-| Data Center to East | - | - | - | - |
-| Data Center to West | - | - | - | - |
-| - | - | - | - | - |
-| - | - | - | - | - |
-| - | - | - | - | - |
-| - | - | - | - | - |
-| - | - | - | - | - |
-| - | - | - | - | - |
-
-
+| Data Center to Border | gig 0/2 | 10.23.1.2 | 255.255.255.248 | /29 |
+| Data Center to East Router | gig 0/0 | 10.23.1.22 | 255.255.255.252 | /30 |
+| Data Center to West Router | gig 0/1 | 10.23.1.33 | 255.255.255.252 | /30 |
+| East Router to Data Center | gig 0/0 | 10.23.1.21 | 255.255.255.252 | /30 | 
+| East Router to East Switch | gig 0/1 | 10.23.20.1 | 255.255.255.0 | /24 | 
+| West Router to Data Center | gig 0/0 | 10.23.1.34 | 255.255.255.252 | /30 | 
+| West Router to West Switch | gig 0/1 | 10.23.40.1 | 255.255.255.0 | /24 | 
 
 
 ## 2. Add your name as part of the hostname on each router (e.g. hostname Adam-EastRouter2)
@@ -44,9 +40,22 @@ The router-to-router subnets only have two addresses (/30)
 ```
 This is required to demonstrate it is your own PT file in the screenshots
 ```
-
+<img width="397" height="196" alt="image" src="https://github.com/user-attachments/assets/929104c7-1692-405c-9e88-5be697fee7cf" />
 
 ## 3. Assign ip to the East and West PC's from the appropriate network
+
+| Device | IP | Subnet | CIDR | Default Gateway |
+| - | - | - | - | - | 
+| East PC | 10.23.20.10 | 255.255.255.0 | /24 | 10.23.20.1 | 
+| West PC | 10.23.40.10 | 255.255.255.0 | /24 | 10.23.40.1 |
+
+<img width="349" height="196" alt="image" src="https://github.com/user-attachments/assets/7c353438-8f59-44d8-9063-49e5bbde9a36" />
+
+***
+
+<img width="340" height="197" alt="image" src="https://github.com/user-attachments/assets/a74c39dc-3325-43d9-a1db-c01dcc62bb69" />
+
+
 
 ## 4. Configure OSPF on all the routers: 
 ```
