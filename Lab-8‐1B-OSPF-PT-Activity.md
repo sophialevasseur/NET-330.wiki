@@ -110,12 +110,6 @@ end
 ```
 <img width="499" height="173" alt="image" src="https://github.com/user-attachments/assets/c913188b-e03e-40d3-a643-323e6834e75a" />
 
-### West PC Ping
-<img width="355" height="213" alt="image" src="https://github.com/user-attachments/assets/ee11d330-2ca0-4a3f-b21d-f3d30f49f7c6" />
-
-### East PC Ping
-<img width="316" height="198" alt="image" src="https://github.com/user-attachments/assets/6e30620b-acd4-40ae-9b05-ee7cf7a39109" />
-
 ## 6. Submit Screenshots:
 
 ### Successful ping of East and West PC ✅  
@@ -125,15 +119,15 @@ end
 * **East PC Ping**
 <img width="316" height="198" alt="image" src="https://github.com/user-attachments/assets/6e30620b-acd4-40ae-9b05-ee7cf7a39109" />
 
-### Output of "sh ip route" on Data Center Router 
+### Output of "sh ip route" on Data Center Router ✅
 * (this should show that all of the networks are in the table, with East and West acquired through OSPF)
 <img width="412" height="206" alt="image" src="https://github.com/user-attachments/assets/ea1470ef-e980-408a-827d-fe02e9bb2a68" />
 
 
-### Output of "sh ip route" on East Router
+### Output of "sh ip route" on East Router ✅
 <img width="410" height="198" alt="image" src="https://github.com/user-attachments/assets/d04b4af1-a29c-458d-b1ae-f7fb41783127" />
 
 
-### Output of "sh ip route" on West Router
+### Output of "sh ip route" on West Router ✅
 <img width="431" height="205" alt="image" src="https://github.com/user-attachments/assets/d2084d3e-f4f7-4b26-bea6-4ad5c3eb51c4" />
 
