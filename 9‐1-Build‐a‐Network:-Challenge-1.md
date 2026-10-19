@@ -19,7 +19,7 @@
 | MTL Network | 172.16.20.0 | 255.255.255.0 | /24 |
 
 
-## 1. Configuring Interfaces
+# 1. Configuring Interfaces
 
 * Montreal is the simpler site, so start there
 * The Montreal Switch is layer 2 only and needs no config
@@ -29,7 +29,24 @@
    * Ports need to be assigned to the correct vlan
 * make sure you are able to ping adjacent interfaces before moving on
 
+## Montreal Router Interfaces
+* In the cli configure the interfaces with the following commands: 
+```
+enable
+conf t
+interface se0/0/0
+ip address 172.16.0.2 255.255.255.252
+no shutdown
+interface fa0/1
+ip address 172.16.20.1 255.255.255.0
+no shutdown
+end
+```
+## BTV Router Interfaces
+* In the cli configure the interfaces with the following commands: 
+```
 
+```
 ## 2. Configuring Routing
 
 * We are using OSPF to build routing tables - no static routes are needed
@@ -39,6 +56,8 @@
    * Configure instance to advertise all directly connected networks
    * OSPF config uses wildcard notation for subnet masks
 * All laptops should be able to ping each other
+
+
 
 # Submit:
 
