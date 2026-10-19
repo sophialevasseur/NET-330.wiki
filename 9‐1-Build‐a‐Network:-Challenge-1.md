@@ -1,2 +1,47 @@
 ## [Module 9](https://github.com/sophialevasseur/NET-330/wiki/Module-9)
 
+# Lab 1 Goals:
+* Using the Starter File: [Build-a-Net-with-BGP-Starter.pkt](https://champlain.instructure.com/courses/2682564/files/407188665/download?wrap=1)[Download Build-a-Net-with-BGP-Starter.pkt](https://champlain.instructure.com/courses/2682564/files/407188665/download?download_frd=1). 
+
+1. Only configure Foster 202 Co. Network - ISP's and Remote Sites are the next lab (Challenge 2)
+2. Configure Interfaces 
+3. Configure BTV Multi-Layer Switch VLANs 
+4. Set up OSPF Routing
+5. Ping successfully among BTV-User, BTV-DC, and MTL networks
+* Recommended Steps and Hints
+
+| Network Name | Network IP | Subnet Mask | CIDR Notation |
+| - | - | - | - |
+| BTV-MTL Link | 172.16.0.0 | 255.255.255.252 | /30 |
+| BTV Core | 172.16.10.0 | 255.255.255.0 | /24 |
+| BTV Users | 172.16.5.0 | 255.255.255.0 | /24 |
+| BVT Data Center | 172.16.6.0 | 255.255.255.0 | /24 |
+| MTL Network | 172.16.20.0 | 255.255.255.0 | /24 |
+
+
+## 1. Configuring Interfaces
+
+* Montreal is the simpler site, so start there
+* The Montreal Switch is layer 2 only and needs no config
+* Configure connected interfaces and make sure they can ping each other - don't worry about routing yet
+* The BTV-DIST-MultiLayer Switch is the only device using VLANs!
+   * Remember - on multi-layer switches, the IP is assigned to the VLAN not the interface
+   * Ports need to be assigned to the correct vlan
+* make sure you are able to ping adjacent interfaces before moving on
+
+
+## 2. Configuring Routing
+
+* We are using OSPF to build routing tables - no static routes are needed
+* Remember - routing configuration is a multi-step process
+   * Turn on routing (multi-layer switches only)
+   * Create ospf instance
+   * Configure instance to advertise all directly connected networks
+   * OSPF config uses wildcard notation for subnet masks
+* All laptops should be able to ping each other
+
+# Submit:
+
+### Screenshot of  "sh ip route" on BTV-Router ❌ 
+### Screenshot of "sh ip route" on MTL-Router ❌
+### Screenshot of User Laptop pinging Montreal Laptop ❌
