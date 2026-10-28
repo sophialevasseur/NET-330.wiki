@@ -29,7 +29,7 @@
    * Ports need to be assigned to the correct vlan
 * make sure you are able to ping adjacent interfaces before moving on
 
-## Montreal Router Interfaces
+## Step 1: Montreal Router Interfaces
 * In the cli configure the interfaces with the following commands: 
 ```
 enable
@@ -37,17 +37,63 @@ conf t
 interface se0/0/0
 ip address 172.16.0.2 255.255.255.252
 no shutdown
-interface fa0/1
+interface fa0/0
 ip address 172.16.20.1 255.255.255.0
 no shutdown
 end
 ```
-## BTV Router Interfaces
+## Step 2: BTV Router Interfaces
 * In the cli configure the interfaces with the following commands: 
 ```
-
+enable
+configure terminal
+interface fa0/0
+ip address 172.16.10.1 255.255.255.0
+no shutdown
+exit
+interface se0/0/0
+ip address 172.16.0.1 255.255.255.252
+clock rate 64000
+no shutdown
+exit
 ```
-## 2. Configuring Routing
+
+## Step 4: BVT-Multi-Layer-Switch
+```
+enable
+configure terminal
+vlan 5
+name Users
+vlan 6
+name DataCenter
+vlan 10
+name Core
+exit
+
+interface fa0/1
+switchport mode access
+switchport access vlan 10
+interface fa0/2
+switchport mode access
+switchport access vlan 5
+interface fa0/3
+switchport mode access
+switchport access vlan 6
+exit
+
+interface vlan 10
+ip address 172.16.10.2 255.255.255.0
+no shutdown
+interface vlan 5
+ip address 172.16.5.1 255.255.255.0
+no shutdown
+interface vlan 6
+ip address 172.16.6.1 255.255.255.0
+no shutdown
+exit
+```
+
+## 2. Configuring OSPF Routing
 
 * We are using OSPF to build routing tables - no static routes are needed
 * Remember - routing configuration is a multi-step process
@@ -55,6 +101,8 @@ end
    * Create ospf instance
    * Configure instance to advertise all directly connected networks
    * OSPF config uses wildcard notation for subnet masks
+
+
 * All laptops should be able to ping each other
 
 
