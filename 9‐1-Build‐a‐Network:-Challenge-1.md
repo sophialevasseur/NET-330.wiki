@@ -129,6 +129,7 @@ exit
 
 ## MTL-Router
 ```
+enable
 conf t
 ip routing
 router ospf 1
@@ -137,11 +138,12 @@ network 172.16.5.0 0.0.0.255 area 0
 network 172.16.6.0 0.0.0.255 area 0
 end
 ```
+<img width="476" height="162" alt="image" src="https://github.com/user-attachments/assets/20b00ef1-9905-47cb-92eb-e44e054318f5" />
 
 ## BTV-MTL-Switch
+```
 
-
-
+```
 
 # Submit:
 
