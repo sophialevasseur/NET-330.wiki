@@ -34,9 +34,10 @@
 ```
 enable
 conf t
-interface se0/0/0
+interface se0/1/0
 ip address 172.16.0.2 255.255.255.252
 no shutdown
+exit
 interface fa0/0
 ip address 172.16.20.1 255.255.255.0
 no shutdown
