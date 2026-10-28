@@ -34,6 +34,7 @@
 ```
 enable
 conf t
+hostname MTL-Router
 interface se0/1/0
 ip address 172.16.0.2 255.255.255.252
 no shutdown
@@ -43,21 +44,24 @@ ip address 172.16.20.1 255.255.255.0
 no shutdown
 end
 ```
+<img width="501" height="422" alt="image" src="https://github.com/user-attachments/assets/39c13d3f-55df-4ac0-b7cd-79c7e041b7b8" />
+
 ## Step 2: BTV Router Interfaces
 * In the cli configure the interfaces with the following commands: 
 ```
 enable
 configure terminal
+hostname BTV-Router
 interface fa0/0
 ip address 172.16.10.1 255.255.255.0
 no shutdown
 exit
 interface se0/0/0
 ip address 172.16.0.1 255.255.255.252
-clock rate 64000
 no shutdown
 exit
 ```
+<img width="616" height="388" alt="image" src="https://github.com/user-attachments/assets/742e1732-e56a-46bb-ac2c-a67db7871f9b" />
 
 ## Step 4: BVT-Multi-Layer-Switch
 ```
@@ -70,18 +74,16 @@ name DataCenter
 vlan 10
 name Core
 exit
-
 interface fa0/1
 switchport mode access
 switchport access vlan 10
 interface fa0/2
 switchport mode access
 switchport access vlan 5
-interface fa0/3
+interface fa0/6
 switchport mode access
 switchport access vlan 6
 exit
-
 interface vlan 10
 ip address 172.16.10.2 255.255.255.0
 no shutdown
@@ -93,6 +95,14 @@ ip address 172.16.6.1 255.255.255.0
 no shutdown
 exit
 ```
+<img width="474" height="246" alt="image" src="https://github.com/user-attachments/assets/6c83d69f-e9a5-407c-820b-9f3a31e2182e" />
+
+***
+<img width="400" height="201" alt="image" src="https://github.com/user-attachments/assets/1efc1f1b-e5d6-4f84-aa59-be9ab37317d4" />
+
+***
+<img width="575" height="350" alt="image" src="https://github.com/user-attachments/assets/b568e5b8-af4b-4816-a934-8d2424954785" />
+
 
 ## 2. Configuring OSPF Routing
 
