@@ -50,7 +50,7 @@ end
 * In the cli configure the interfaces with the following commands: 
 ```
 enable
-configure terminal
+conf t
 hostname BTV-Router
 interface fa0/0
 ip address 172.16.10.1 255.255.255.0
@@ -66,7 +66,7 @@ exit
 ## Step 4: BVT-Multi-Layer-Switch
 ```
 enable
-configure terminal
+conf t
 vlan 5
 name Users
 vlan 6
