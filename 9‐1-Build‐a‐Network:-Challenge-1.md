@@ -104,7 +104,7 @@ exit
 <img width="575" height="350" alt="image" src="https://github.com/user-attachments/assets/b568e5b8-af4b-4816-a934-8d2424954785" />
 
 
-## 2. Configuring OSPF Routing
+# 2. Configuring OSPF Routing
 
 * We are using OSPF to build routing tables - no static routes are needed
 * Remember - routing configuration is a multi-step process
@@ -113,8 +113,35 @@ exit
    * Configure instance to advertise all directly connected networks
    * OSPF config uses wildcard notation for subnet masks
 
-
 * All laptops should be able to ping each other
+
+## BTV-Router
+```
+router ospf 1
+network 172.16.0.0 0.0.0.3 area 0
+network 172.16.10.0 0.0.0.255 area 0
+end
+```
+router ospf 1
+network 172.16.0.0 0.0.0.3 area 0
+network 172.16.20.0 0.0.0.255 area 0
+end
+```
+
+
+## MTL-Router
+```
+configure terminal
+ip routing
+router ospf 1
+network 172.16.10.0 0.0.0.255 area 0
+network 172.16.5.0 0.0.0.255 area 0
+network 172.16.6.0 0.0.0.255 area 0
+end
+```
+
+## BTV-MTL-Switch
+
 
 
 
