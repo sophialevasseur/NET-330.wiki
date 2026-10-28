@@ -21,6 +21,7 @@
 ## BTV-Router:
 * This will be the new link to the Vermont Router:
 ```
+enable
 conf t
 interface fa0/1
 ip address 192.168.2.2 255.255.255.252
