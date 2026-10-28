@@ -28,6 +28,7 @@ ip address 192.168.2.2 255.255.255.252
 no shutdown
 exit
 ```
+<img width="481" height="250" alt="image" src="https://github.com/user-attachments/assets/47a30730-b5c6-46dd-a078-bfdf7d7e60f1" />
 
 ## Vermont-ISP:
 ```
@@ -42,6 +43,7 @@ ip address 192.168.1.1 255.255.255.252
 no shutdown
 exit
 ```
+<img width="616" height="299" alt="image" src="https://github.com/user-attachments/assets/df9ce851-dae7-4d6a-bd19-4a7c0323ff13" />
 
 ## Pacific-ISP
 ```
@@ -60,6 +62,7 @@ clock rate 64000
 no shutdown
 exit
 ```
+<img width="615" height="411" alt="image" src="https://github.com/user-attachments/assets/50d9ae08-7fe9-48fb-9a20-5f8c1d2baffa" />
 
 ## Partner-Company
 ```
@@ -74,6 +77,7 @@ ip address 10.15.6.1 255.255.255.0
 no shutdown
 exit
 ```
+<img width="617" height="352" alt="image" src="https://github.com/user-attachments/assets/d163b257-b14f-4966-a941-136e49f42fea" />
 
 ## Customer-Company
 ```
@@ -88,11 +92,15 @@ ip address 10.200.24.1 255.255.255.0
 no shutdown
 exit
 ```
+<img width="616" height="395" alt="image" src="https://github.com/user-attachments/assets/95ca6b16-ebcf-4f86-862f-b83f660b0f23" />
 
 # Submit: 
 ### Screenshot of "sh ip route" on Pacific ISP ❌ 
+
 ### Screenshot of "sh ip route" on Vermont ISP ❌
+
 ### Screenshot of "sh ip route" on BTV-Router ❌
+
 ### Screenshot of Customer PC pinging Data-Center Station ❌
 
 
