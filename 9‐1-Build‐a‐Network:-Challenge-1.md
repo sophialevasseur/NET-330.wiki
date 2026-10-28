@@ -140,6 +140,7 @@ end
 ```
 <img width="476" height="162" alt="image" src="https://github.com/user-attachments/assets/20b00ef1-9905-47cb-92eb-e44e054318f5" />
 
+
 ## BTV-MTL-Switch
 ```
 enable
@@ -151,9 +152,16 @@ network 172.16.5.0 0.0.0.255 area 0
 network 172.16.6.0 0.0.0.255 area 0
 end
 ```
+<img width="620" height="254" alt="image" src="https://github.com/user-attachments/assets/c7ede7ca-2c0d-4415-8d86-30ce99eaaeff" />
 
 # Submit:
 
-### Screenshot of  "sh ip route" on BTV-Router ❌ 
-### Screenshot of "sh ip route" on MTL-Router ❌
-### Screenshot of User Laptop pinging Montreal Laptop ❌
+### Screenshot of  "sh ip route" on BTV-Router ✅ 
+<img width="607" height="273" alt="image" src="https://github.com/user-attachments/assets/c5218764-401f-4f43-bb3e-5606e4f07bc6" />
+
+### Screenshot of "sh ip route" on MTL-Router ✅
+<img width="640" height="296" alt="image" src="https://github.com/user-attachments/assets/ea56183a-5acb-4bf6-b411-32f8866bc066" />
+
+### Screenshot of User Laptop pinging Montreal Laptop ✅ 
+<img width="485" height="334" alt="image" src="https://github.com/user-attachments/assets/0105eec5-cd4a-40c4-a50b-476f51549ed9" />
+
