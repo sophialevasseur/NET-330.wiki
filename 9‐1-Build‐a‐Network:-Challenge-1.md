@@ -117,21 +117,19 @@ exit
 
 ## BTV-Router
 ```
+enable
+conf t
 router ospf 1
 network 172.16.0.0 0.0.0.3 area 0
 network 172.16.10.0 0.0.0.255 area 0
-end
+exit
 ```
-router ospf 1
-network 172.16.0.0 0.0.0.3 area 0
-network 172.16.20.0 0.0.0.255 area 0
-end
-```
+<img width="475" height="143" alt="image" src="https://github.com/user-attachments/assets/14178591-bf71-4822-923d-48f03b1ddf75" />
 
 
 ## MTL-Router
 ```
-configure terminal
+conf t
 ip routing
 router ospf 1
 network 172.16.10.0 0.0.0.255 area 0
