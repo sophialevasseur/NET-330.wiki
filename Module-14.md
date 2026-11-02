@@ -1,14 +1,4 @@
-# TOPIC
-
-## Class Activities
-* [-](-)
-* [-](url)
-* [-](url)
-
-## Readings
-* [-](url)
+# Load Balancing
 
 ## Labs & Assignments
-* [text](url)
-* [text](url)
-* [text](url)
+* [Lab 14-1 HAProxy Load Balancer - Lab](https://github.com/sophialevasseur/NET-330/wiki/Lab-14%E2%80%901-HAProxy-Load-Balancer-%E2%80%90-Lab)
