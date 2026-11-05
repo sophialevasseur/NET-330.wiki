@@ -21,6 +21,7 @@ NOTE:
 ## Lab Goals
 
 ### 1. Ping the various PCs and Servers to ensure connectivity
+<img width="358" height="608" alt="image" src="https://github.com/user-attachments/assets/f1b4c792-93fd-4478-8acc-a07828a2cecc" />
 
 ### 2.  Block the 192.168.11.0/24 network from entering (inbound serial 0/0/0) on Router 3 using a Standard ACL
 * Rr is a typo - should be R2
