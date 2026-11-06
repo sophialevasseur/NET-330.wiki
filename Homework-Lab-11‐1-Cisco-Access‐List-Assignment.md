@@ -23,6 +23,8 @@ NOTE:
 ### 1. Ping the various PCs and Servers to ensure connectivity
 <img width="358" height="608" alt="image" src="https://github.com/user-attachments/assets/f1b4c792-93fd-4478-8acc-a07828a2cecc" />
 
+***
+
 ### 2.  Block the 192.168.11.0/24 network from entering (inbound serial 0/0/0) on Router 3 using a Standard ACL
 * Rr is a typo - should be R2
 * PC3 (192.168.11.10) should not be able to ping PC5 (192.168.30.10
@@ -53,6 +55,8 @@ end
 4. PC1 should be able to ping PC5
 <img width="344" height="207" alt="image" src="https://github.com/user-attachments/assets/9849e1e4-ab8e-4c79-b448-788742a58c5d" />
 
+***
+
 ### 3. Block network 192.168.10.0/24 from reaching the Internet.
    * On Router 2 serial 0/0/0, use an Extended ACL to prevent outbound packets from 192.168.10.0/24 from reaching the ISP address 200.200.200.1 
    * PC1 should not be able to ping 200.200.200.1
@@ -78,7 +82,11 @@ end
 3. PC1 should not be able to ping 200.200.200.1
 <img width="319" height="221" alt="image" src="https://github.com/user-attachments/assets/fe23b8ca-39a4-4c09-8e51-e7aa8a5accb0" />
 
+***
+
 ### 4. Skip VTY exercise
+
+***
 
 ### 5. Complete 2  out of 3 Additional Configurations (listed as Bonus Tasks in .pka) using Extended Access Lists on the appropriate router
 
