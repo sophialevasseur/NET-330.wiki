@@ -68,7 +68,7 @@ The Private Addressing space of 172.16.0.0/16 will be used for all internal VLAN
 
 # Assignment for Part 1:
 
-1. Create a Subnet/VLAN table for all internal networks in Main (East, West, Central), South, and North that includes:
+## 1. Create a Subnet/VLAN table for all internal networks in Main (East, West, Central), South, and North that includes:
 * VLAN ID
 * VLAN Name
 * Network Address
@@ -77,16 +77,76 @@ The Private Addressing space of 172.16.0.0/16 will be used for all internal VLAN
 * Submit Table
 
 
-Create a network design in Packet Tracer that includes:
-Main Campus (all 3 buildings/Distribution Areas), North, South
-Main Campus Border Router(Cisco 2911)
-Main Campus Distribution Routers/Switches (Cisco 3560 Multi-Layer Switch)
-Main Campus Core Switch (Cisco 2960)
-North and South combined Border/Distribution Router (Cisco 3560 Multi-Layer Switch)
-Edge switches (Cisco 2960)
-1 each in West-Main, East-Main, North, and South
-2 in Central-Main: 1 for the building users, and 1 for the Data Center
-ISP Router (Cisco 2911)
+## 2. Create a network design in Packet Tracer that includes:
+* Main Campus (all 3 buildings/Distribution Areas), North, South
+* Main Campus Border Router(Cisco 2911)
+* Main Campus Distribution Routers/Switches (Cisco 3560 Multi-Layer Switch)
+* Main Campus Core Switch (Cisco 2960)
+* North and South combined Border/Distribution Router (Cisco 3560 Multi-Layer Switch)
+* Edge switches (Cisco 2960)
+   * 1 each in West-Main, East-Main, North, and South
+   * 2 in Central-Main: 1 for the building users, and 1 for the Data Center
+* ISP Router (Cisco 2911)
+
+When complete, your network should look something like this (note that the ISP router is missing from the image):
+### Example Image: 
+<img width="509" height="379" alt="image" src="https://github.com/user-attachments/assets/e2e6537e-aa7f-4755-b211-f7948aaf1f46" />
+
+***
+
+### My Image: 
+_INSERT IMAGE HERE_
+
+***
+# Connecting Devices: 
+1. Connect devices with cables as required
+2. Configure IP address
+* For routers
+   * IP addresses on physical interfaces 
+* For Multi-layer Switches (aka routing switches)
+   * VLAN definitions (what VLANs will be on that switch)
+      * Don't forget the Backbone VLAN for Central Campus Routers
+   * IP address on the VLAN interfaces
+* NOTE: Remember, every IP address can only be used once.  For router to router connections, make sure each side has a unique IP
+
+3. On the switches configure VLANS
+* On Edge Switches
+   * Define VLANs
+   * Create some Access Ports for each VLAN
+   * Configure trunk ports for the port connecting to the Distribution Router
+* On Core Switch
+   * Define VLANs
+   * Configure Trunk Ports as required
+* On Multi-Layer Switches
+   * Configure Trunk Ports as required
+
+4. Main Campus OSPF
+* Configure OSPF on the Main Campus routers (we will address North and South in Part 2)
+* Use OSPF authentication
+* Add workstations to:
+   * Psych VLAN (East)
+   * Counseling VLAN (West)
+   * Clinic VLAN (Central)
+   * Clinic VLAN (West)
+   * Production Server VLAN (Central)
+* Assign IP addresses from the VLAN to those workstations
+* Confirm OSPF is working by pinging between VLANs
+   * NOTE: "sh ip route" will show you the routing tables on the distribution routers.  
+
+# Submission:
+### Address Table
+
+| Name | IP Address | CIDR | Subnet Mask | Default Gateway | Network Range |
+| - | - | - | - | - | - |
+| Main Campus Hospital | 152.16.10.0 | /24 | 255.255.255.0 | - | - |
+| Commmunity Hospital South | 212.232.16.0 | /24 | 255.255.255.0 | - | - |
+| Commmunity Hospital North | 89.25.202.0 | /24 | 255.255.255.0 | - | - |
+
+
+### Packet Tracer File
+
+
+
 
 
 
