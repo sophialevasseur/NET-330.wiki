@@ -70,14 +70,23 @@ The Private Addressing space of 172.16.0.0/16 will be used for all internal VLAN
 
 1. Create a Subnet/VLAN table for all internal networks in Main (East, West, Central), South, and North that includes:
 * VLAN ID
-VLAN Name
-Network Address
-Subnet Mask
-Default Gateway
-Submit Table
+* VLAN Name
+* Network Address
+* Subnet Mask
+* Default Gateway
+* Submit Table
 
 
-
+Create a network design in Packet Tracer that includes:
+Main Campus (all 3 buildings/Distribution Areas), North, South
+Main Campus Border Router(Cisco 2911)
+Main Campus Distribution Routers/Switches (Cisco 3560 Multi-Layer Switch)
+Main Campus Core Switch (Cisco 2960)
+North and South combined Border/Distribution Router (Cisco 3560 Multi-Layer Switch)
+Edge switches (Cisco 2960)
+1 each in West-Main, East-Main, North, and South
+2 in Central-Main: 1 for the building users, and 1 for the Data Center
+ISP Router (Cisco 2911)
 
 
 
