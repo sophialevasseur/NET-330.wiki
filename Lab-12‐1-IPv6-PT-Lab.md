@@ -110,6 +110,22 @@ end
 3. Make sure interface is not shutdown
 4. Exit config mode and run "show ipv6 interface brief" to see that an IPv6 address is assigned
 
+### Config:
+
+```
+enable
+conf t
+ipv6 unicast-routing
+interface fastethernet0/0
+ipv6 address 1800:2200:185::/64 eui-64
+no shutdown
+end
+show ipv6 interface brief
+```
+<img width="448" height="176" alt="image" src="https://github.com/user-attachments/assets/bf46d722-b772-4dc7-bdf1-d272ddf054ca" />
+
+<img width="302" height="100" alt="image" src="https://github.com/user-attachments/assets/34d954c0-f26f-498e-af60-e192cbc2338d" />
+
 ***
 
 # Step V: Configure Middlebury and Champlain router ISP interfaces to get IPv6 addresses
@@ -119,6 +135,33 @@ end
 2. Make sure interfaces are not shutdown
 3. Use show ipv6 interface brief to make sure they have addresses on the VTEL network
 4. Ping among the router VTEL addresses to ensure connectivity
+
+### Commands ran: 
+1. (on CC-R)
+
+```
+enable
+configure terminal
+interface fastethernet0/0
+ipv6 address autoconfig
+no shutdown
+end
+show ipv6 interface brief
+```
+<img width="457" height="238" alt="image" src="https://github.com/user-attachments/assets/297439b5-555c-4018-9e57-1d93c1dfd6eb" />
+
+
+2. (on MC-R)
+```
+enable
+configure terminal
+interface fastethernet0/0
+ipv6 address autoconfig
+no shutdown
+end
+show ipv6 interface brief
+```
+<img width="453" height="235" alt="image" src="https://github.com/user-attachments/assets/b45c4432-2ded-4e46-9c05-1bf539306fd2" />
 
 ***
 
