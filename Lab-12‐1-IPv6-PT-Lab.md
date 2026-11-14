@@ -2,6 +2,7 @@
 
 ### IPv6 between 2 Sites: Class Lab
 For this lab, we will be working with the scenario below:
+
 <img width="539" height="217" alt="image" src="https://github.com/user-attachments/assets/514f0ba0-0d8e-4967-8df8-bae5b017bd81" />
 
 ### Goal: 
@@ -30,9 +31,20 @@ Successfully ping between an IPv6 host at Champlain and an IPv6 Host at Middlebu
 4. Make sure FastEthernet 0/1 is not shutdown
 
 ## Commands ran: 
+```
+enable
+conf t
+ipv6 unicast-routing
+ipv6 general-prefix champ-pre 2620:E4:C000::/64
+interface fastethernet0/1
+ipv6 address champ-pre ::1/64
+no shutdown
+exit
+```
+<img width="451" height="158" alt="image" src="https://github.com/user-attachments/assets/468f355a-880e-4db7-bdcb-e92ef1a8ca4f" />
 
-
-
+*** 
+<img width="297" height="138" alt="image" src="https://github.com/user-attachments/assets/96f2848f-3f6c-428f-8c25-f202d48c55f7" />
 
 
 ***
@@ -43,12 +55,53 @@ Successfully ping between an IPv6 host at Champlain and an IPv6 Host at Middlebu
 3. You should see the IP address populate starting with 2620:e4:c000......
 4. From the Desktop Command Prompt: ping 2620:e4:c000::1 and it should succeed
 
+### Commands Ran: 
+1. On the Champlain Host PC, I went to IP Config on the desktop and changed IPv6 from static to automatic
+2. This was supposed to enable a proper ping from pc to router but it didn't so I ran these commands on the router to fix it
+```
+enable
+conf t
+interface fastethernet0/1
+no ipv6 address champ-pre ::1/64
+ipv6 address 2620:E4:C000::1/64
+end
+```
+<img width="344" height="111" alt="image" src="https://github.com/user-attachments/assets/ff96a267-a316-419b-9802-b5ace539c8a7" />
+
+***
+<img width="371" height="250" alt="image" src="https://github.com/user-attachments/assets/6ee2a50f-4f17-4f9f-b20e-3979b129b0cc" />
+
+***
+<img width="531" height="391" alt="image" src="https://github.com/user-attachments/assets/0c58b09e-f0c3-4cd1-bfc2-1a3d4d1b4a7e" />
+
 ***
 
 # Step III: Repeat Steps I and II for Middlebury
 1. Perform the same steps for Middlebury but make sure to update the IPv6 networks/prefixes for Middlebury
 
+### Configuring the MC Router
+```
+enable
+conf t
+ipv6 unicast-routing
+ipv6 general-prefix midd-pre 2001:1890:139D::/64
+interface fastethernet0/1
+ipv6 address 2001:1890:139D::1/64
+no shutdown
+end
+```
+
 ***
+<img width="435" height="219" alt="image" src="https://github.com/user-attachments/assets/db71a87a-2a6d-4af3-9798-4d9a248b49cb" />
+
+***
+### Check to make sure connection works
+1. Run `show ipv6 interface brief` for confirmation
+
+<img width="320" height="110" alt="image" src="https://github.com/user-attachments/assets/1aabccb4-a372-4e7a-9cf7-9af5bb0522a0" />
+
+2. Ping the router from Middlebury Host
+<img width="329" height="232" alt="image" src="https://github.com/user-attachments/assets/1b22a849-387f-4c63-8c31-e74ab82e248a" />
 
 # Step IV: Configure VTEL Router
 1. Enable ipv6 unicast-routing as you did with Champlain and Middlebury
