@@ -163,7 +163,48 @@ show ipv6 interface brief
 ```
 <img width="453" height="235" alt="image" src="https://github.com/user-attachments/assets/b45c4432-2ded-4e46-9c05-1bf539306fd2" />
 
+
+### Troubleshooting:
+* Since there was no 8000 address added we need to fix that: 
+* On both routers, run these commands to fix: 
+
+* On CC-R: 
+```
+configure terminal
+interface fastethernet0/0
+shutdown
+no shutdown
+end
+```
+
+```
+configure terminal
+interface fastethernet0/0
+no ipv6 address autoconfig
+ipv6 address 1800:2200:185::/64 eui-64
+end
+
 ***
+ping 
+
+* On MC-R
+```
+enable
+conf t
+interface fastethernet0/0
+no ipv6 address autoconfig
+ipv6 address 1800:2200:185::/64 eui-64
+end
+```
+
+* Ping Tests
+```
+ping 1800:2200:185:0:2D0:FFFF:FE07:BD01
+ping 1800:2200:185:0:201:C7FF:FE71:8E01
+```
+<img width="491" height="148" alt="image" src="https://github.com/user-attachments/assets/12d5eeca-2cce-46a9-b15c-45bce8be09ff" />
+
+
 
 # Step VI: Configure IPv6 RIP so that the Routes are Broadcast
 1. On all 3 routers - and each interface using IPv6 - enable RIP with a process number.
@@ -172,11 +213,60 @@ show ipv6 interface brief
 3. You should now be able to ping Champlain Host to Middlebury Host!
 
 ***
+
+### Commands: 
+* On CC-R
+```
+conf t
+interface fastethernet0/0
+ipv6 rip process1 enable
+interface fastethernet0/1
+ipv6 rip process1 enable
+end
+```
+<img width="392" height="296" alt="image" src="https://github.com/user-attachments/assets/9d6e52dd-e490-47e0-8042-e3f2f0bab130" />
+
+***
+
+
+* On MC-R
+```
+conf t
+interface fastethernet0/0
+ipv6 rip process1 enable
+interface fastethernet0/1
+ipv6 rip process1 enable
+end
+```
+<img width="401" height="309" alt="image" src="https://github.com/user-attachments/assets/bfe06323-d62c-46dc-9f3d-443cf5ccadd7" />
+
+
+* On VTELL
+```
+conf t
+interface fastethernet0/0
+ipv6 rip process1 enable
+end
+```
+<img width="408" height="257" alt="image" src="https://github.com/user-attachments/assets/d0c77902-0207-4d19-89bb-8c27002d2507" />
+
+
+
 # Submit:
 
 ### Screenshots of output from "show ipv6 route" command on all 3 routers
 
+<img width="392" height="296" alt="image" src="https://github.com/user-attachments/assets/9d6e52dd-e490-47e0-8042-e3f2f0bab130" />
+
+***
+<img width="401" height="309" alt="image" src="https://github.com/user-attachments/assets/bfe06323-d62c-46dc-9f3d-443cf5ccadd7" />
+
+***
+<img width="408" height="257" alt="image" src="https://github.com/user-attachments/assets/d0c77902-0207-4d19-89bb-8c27002d2507" />
+
+
 ### Screenshot of successful ping using ipv6 address between Champlain and Middlebury hosts
+<img width="398" height="212" alt="image" src="https://github.com/user-attachments/assets/5cc8b769-9f65-4233-9c9c-d0447c8b3b91" />
 
 
 # Resources: 
