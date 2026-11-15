@@ -177,15 +177,14 @@ no shutdown
 end
 ```
 
+
 ```
 configure terminal
 interface fastethernet0/0
 no ipv6 address autoconfig
 ipv6 address 1800:2200:185::/64 eui-64
 end
-
-***
-ping 
+```
 
 * On MC-R
 ```
