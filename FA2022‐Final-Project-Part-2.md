@@ -1,7 +1,5 @@
 ## [FA2022-Final Project Part 2](https://github.com/sophialevasseur/NET-330/wiki/Module-15)
 
-## [FA2022-Final Project Part 2](https://github.com/sophialevasseur/NET-330/wiki/Module-15)
-
 # End Goal: 
 At the conclusion of Part 1, you have designed and started configuring the Hospital Network in Packet Tracer.  For Part 2 of the assignment, you will:
 
