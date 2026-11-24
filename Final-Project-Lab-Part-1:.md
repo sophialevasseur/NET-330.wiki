@@ -63,6 +63,7 @@ switchport trunk allowed vlan 20,30,40,60
 end
 write memory
 ```
+<img width="467" height="507" alt="image" src="https://github.com/user-attachments/assets/88719627-49e9-4dc2-a6f0-2d598047e644" />
 
 ***
 
@@ -89,12 +90,14 @@ interface range fa0/10 - 13
 switchport mode access
 switchport access vlan 40
 interface fa0/1
-description Uplink to Main-Central-Distribution
+description uplink to Main-Central-Distribution
 switchport mode trunk
 switchport trunk allowed vlan 20,30,40
 end
 write memory
 ```
+<img width="453" height="482" alt="image" src="https://github.com/user-attachments/assets/b01f27fb-ef36-4441-a241-05149d88962c" />
+
 ***
 
 ### Data Center Edge Switch ~ 2960 ~
@@ -120,12 +123,14 @@ interface range fa0/10 - 13
 switchport mode access
 switchport access vlan 90
 interface fa0/1
-description Uplink to Main-Central-Distribution
+description uplink to Main-Central-Distribution
 switchport mode trunk
 switchport trunk allowed vlan 70,80,90
 end
 write memory
 ```
+<img width="457" height="481" alt="image" src="https://github.com/user-attachments/assets/299cc80f-56a9-4beb-9daf-a3c90a4aba02" />
+
 ***
 
 ### East Edge Switch ~ 2960 ~
@@ -156,12 +161,13 @@ interface range fa0/14 - 17
 switchport mode access
 switchport access vlan 50
 interface fa0/1
-description Uplink to Main-East-Dist
+description uplink to Main-East-Distribution
 switchport mode trunk
 switchport trunk allowed vlan 20,30,40,50
 end
 write memory
 ```
+<img width="458" height="479" alt="image" src="https://github.com/user-attachments/assets/4bb2616a-87d6-42aa-a82e-b6b9de0dc5bd" />
 
 ***
 
@@ -169,25 +175,245 @@ write memory
 
 ## Core Switches
 ### Main Core ~ 2960 ~
-
-
+```
+enable
+conf t
+hostname Main-Core
+vtp mode transparent
+vlan 10
+name Backbone
+vlan 20
+name Clinic
+vlan 30
+name Guest
+vlan 40
+name Building-Control
+exit
+interface fa0/1
+description to Main-Campus-Border g0/1 
+switchport mode access
+switchport access vlan 10
+interface range fa0/2 - 4
+description trunks to West/Central/East Distribution
+switchport mode trunk
+switchport trunk allowed vlan 10,20,30,40
+end
+write memory
+```
 
 ## Distribution Switches
 ### West Distribution Switch ~ 3560 ~
+```
+enable
+conf t
+hostname Main-West-Distribution
+ip routing
+vtp mode transparent
+vlan 10
+name Backbone
+vlan 20
+name Clinic
+vlan 30
+name Guest
+vlan 40
+name Building-Control
+vlan 60
+name Counseling
+exit
+interface fa0/1
+description To Main-Core
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan 10,20,30,40
+interface fa0/2
+description To Main-West-Edge
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan 20,30,40,60
+interface vlan 10
+ip address 172.16.10.3 255.255.255.0
+ip ospf message-digest-key 1 md5 Hosp1tal
+no shutdown
+interface vlan 60
+ip address 172.16.12.1 255.255.255.0
+no shutdown
+exit
+router ospf 1
+router-id 3.3.3.3
+network 172.16.10.0 0.0.0.255 area 0
+network 172.16.12.0 0.0.0.255 area 0
+area 0 authentication message-digest
+passive-interface vlan 60
+end
+write memory
+```
 
 ### Central Distribution Switch ~ 3560 ~
+```
+enable
+conf t
+hostname Main-Central-Distribution
+ip routing
+vtp mode transparent
+vlan 10
+name Backbone
+vlan 20
+name Clinic
+vlan 30
+name Guest
+vlan 40
+name Building-Control
+vlan 70
+name Production
+vlan 80
+name Development
+vlan 90
+name Health-Records
+exit
+interface fa0/1
+description To Main-Core
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan 10,20,30,40
+interface fa0/2
+description To Main-Central-Edge
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan 20,30,40
+interface fa0/3
+description To Main-DataCenter-Edge
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan 70,80,90
+interface vlan 10
+ip address 172.16.10.2 255.255.255.0
+ip ospf message-digest-key 1 md5 Hosp1tal
+no shutdown
+interface vlan 20
+ip address 172.16.0.1 255.255.252.0
+no shutdown
+interface vlan 30
+ip address 172.16.4.1 255.255.252.0
+no shutdown
+interface vlan 40
+ip address 172.16.8.1 255.255.254.0
+no shutdown
+interface vlan 70
+ip address 172.16.13.1 255.255.255.0
+no shutdown
+interface vlan 80
+ip address 172.16.14.1 255.255.255.0
+no shutdown
+interface vlan 90
+ip address 172.16.15.1 255.255.255.0
+no shutdown
+exit
+router ospf 1
+router-id 2.2.2.2
+network 172.16.0.0 0.0.255.255 area 0
+area 0 authentication message-digest
+passive-interface vlan 20
+passive-interface vlan 30
+passive-interface vlan 40
+passive-interface vlan 70
+passive-interface vlan 80
+passive-interface vlan 90
+end
+write memory
+```
 
 ### East Distribution Switch ~ 3560 ~
-
+```
+enable
+conf t
+hostname Main-East-Distribution
+ip routing
+vtp mode transparent
+vlan 10
+name Backbone
+vlan 20
+name Clinic
+vlan 30
+name Guest
+vlan 40
+name Building-Control
+vlan 50
+name Psych
+exit
+interface fa0/1
+description To Main-Core
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan 10,20,30,40
+interface fa0/2
+description To Main-East-Edge
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan 20,30,40,50
+interface vlan 10
+ip address 172.16.10.4 255.255.255.0
+ip ospf message-digest-key 1 md5 Hosp1tal
+no shutdown
+interface vlan 50
+ip address 172.16.11.1 255.255.255.0
+no shutdown
+exit
+router ospf 1
+router-id 4.4.4.4
+network 172.16.10.0 0.0.0.255 area 0
+network 172.16.11.0 0.0.0.255 area 0
+area 0 authentication message-digest
+passive-interface vlan 50
+end
+write memory
+```
 
 ## Border Router
 ### Main Border ~ 2911 ~
-
-
+```
+enable
+conf t
+hostname Main-Campus-Border
+interface g0/0
+description to ISP 
+ip address 152.16.10.2 255.255.255.252
+ip nat outside
+no shutdown
+interface g0/1
+description To Main-Core 
+ip address 172.16.10.1 255.255.255.0
+ip ospf message-digest-key 1 md5 Hosp1tal
+ip nat inside
+no shutdown
+exit
+ip route 0.0.0.0 0.0.0.0 152.16.10.1
+access-list 1 permit 172.16.0.0 0.0.255.255
+ip nat inside source list 1 interface g0/0 overload
+router ospf 1
+router-id 1.1.1.1
+network 172.16.10.0 0.0.0.255 area 0
+area 0 authentication message-digest
+default-information originate
+end
+write memory
+```
 
 ## ISP Routers
 ### ISP Router ~ 2911 ~
-
+```
+enable
+conf t
+hostname ISP-Router
+interface g0/0
+description To Hospital Main-Campus-Border
+ip address 152.16.10.1 255.255.255.252
+no shutdown
+interface loopback 0
+description Simulated Internet host
+ip address 8.8.8.8 255.255.255.255
+end
+write memory
+```
 
 
 
