@@ -200,6 +200,9 @@ switchport trunk allowed vlan 10,20,30,40
 end
 write memory
 ```
+<img width="465" height="508" alt="image" src="https://github.com/user-attachments/assets/69f554ea-6842-4242-8545-51afaa0c0a47" />
+
+***
 
 ## Distribution Switches
 ### West Distribution Switch ~ 3560 ~
@@ -221,18 +224,18 @@ vlan 60
 name Counseling
 exit
 interface fa0/1
-description To Main-Core
+description to Main-Core
 switchport trunk encapsulation dot1q
 switchport mode trunk
 switchport trunk allowed vlan 10,20,30,40
 interface fa0/2
-description To Main-West-Edge
+description to Main-West-Edge
 switchport trunk encapsulation dot1q
 switchport mode trunk
 switchport trunk allowed vlan 20,30,40,60
 interface vlan 10
 ip address 172.16.10.3 255.255.255.0
-ip ospf message-digest-key 1 md5 Hosp1tal
+ip ospf message-digest-key 1 md5 Ch@mpl@in
 no shutdown
 interface vlan 60
 ip address 172.16.12.1 255.255.255.0
@@ -247,6 +250,10 @@ passive-interface vlan 60
 end
 write memory
 ```
+<img width="414" height="291" alt="image" src="https://github.com/user-attachments/assets/f2766c96-078f-43da-adfa-27bd97058510" />
+
+***
+<img width="393" height="347" alt="image" src="https://github.com/user-attachments/assets/dad9c5c5-dfb6-4f6c-8c2f-e4579bf5acce" />
 
 ### Central Distribution Switch ~ 3560 ~
 ```
@@ -271,23 +278,23 @@ vlan 90
 name Health-Records
 exit
 interface fa0/1
-description To Main-Core
+description to Main-Core
 switchport trunk encapsulation dot1q
 switchport mode trunk
 switchport trunk allowed vlan 10,20,30,40
 interface fa0/2
-description To Main-Central-Edge
+description to Main-Central-Edge
 switchport trunk encapsulation dot1q
 switchport mode trunk
 switchport trunk allowed vlan 20,30,40
 interface fa0/3
-description To Main-DataCenter-Edge
+description to Main-DataCenter-Edge
 switchport trunk encapsulation dot1q
 switchport mode trunk
 switchport trunk allowed vlan 70,80,90
 interface vlan 10
 ip address 172.16.10.2 255.255.255.0
-ip ospf message-digest-key 1 md5 Hosp1tal
+ip ospf message-digest-key 1 md5 Ch@mpl@in
 no shutdown
 interface vlan 20
 ip address 172.16.0.1 255.255.252.0
@@ -321,6 +328,15 @@ passive-interface vlan 90
 end
 write memory
 ```
+<img width="427" height="482" alt="image" src="https://github.com/user-attachments/assets/6f2c02b0-107c-4f39-87fa-d74cc28632e9" />
+
+*** 
+<img width="440" height="481" alt="image" src="https://github.com/user-attachments/assets/82be04e2-0a5b-4f9b-97e0-7ba28a2e7c01" />
+
+***
+<img width="497" height="279" alt="image" src="https://github.com/user-attachments/assets/0b3a0e61-7b2d-4d58-a20d-0dc8f1f5579e" />
+
+***
 
 ### East Distribution Switch ~ 3560 ~
 ```
@@ -341,18 +357,18 @@ vlan 50
 name Psych
 exit
 interface fa0/1
-description To Main-Core
+description to Main-Core
 switchport trunk encapsulation dot1q
 switchport mode trunk
 switchport trunk allowed vlan 10,20,30,40
 interface fa0/2
-description To Main-East-Edge
+description to Main-East-Edge
 switchport trunk encapsulation dot1q
 switchport mode trunk
 switchport trunk allowed vlan 20,30,40,50
 interface vlan 10
 ip address 172.16.10.4 255.255.255.0
-ip ospf message-digest-key 1 md5 Hosp1tal
+ip ospf message-digest-key 1 md5 Ch@mpl@in
 no shutdown
 interface vlan 50
 ip address 172.16.11.1 255.255.255.0
@@ -367,6 +383,12 @@ passive-interface vlan 50
 end
 write memory
 ```
+<img width="418" height="434" alt="image" src="https://github.com/user-attachments/assets/2ec654f6-5c8f-4366-a693-9ae0bb02a579" />
+
+***
+<img width="485" height="221" alt="image" src="https://github.com/user-attachments/assets/4edac1de-88e1-4af0-b812-f82a473d955a" />
+
+***
 
 ## Border Router
 ### Main Border ~ 2911 ~
@@ -397,6 +419,9 @@ default-information originate
 end
 write memory
 ```
+<img width="505" height="479" alt="image" src="https://github.com/user-attachments/assets/9513aba2-71a9-47db-b5d1-a62d04f3410d" />
+
+***
 
 ## ISP Routers
 ### ISP Router ~ 2911 ~
@@ -414,6 +439,7 @@ ip address 8.8.8.8 255.255.255.255
 end
 write memory
 ```
+<img width="461" height="380" alt="image" src="https://github.com/user-attachments/assets/63ffe281-a86b-4d28-8671-98c2f2d7c219" />
 
 
 
