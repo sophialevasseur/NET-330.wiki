@@ -442,9 +442,14 @@ write memory
 <img width="461" height="380" alt="image" src="https://github.com/user-attachments/assets/63ffe281-a86b-4d28-8671-98c2f2d7c219" />
 
 
+# Submission: 
+### 3560 Switch Verification
+<img width="527" height="490" alt="image" src="https://github.com/user-attachments/assets/b51b5e47-a69a-455d-a943-8624d5e1958a" />
 
+### 2960 Switch Verification
+<img width="421" height="284" alt="image" src="https://github.com/user-attachments/assets/6793f4c2-437d-42f2-b685-3caa608c9d78" />
 
-
+### PC Ping Verification
 
 
 
