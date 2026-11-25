@@ -114,7 +114,7 @@ _INSERT IMAGE HERE_
    * IP address on the VLAN interfaces
 * NOTE: Remember, every IP address can only be used once.  For router to router connections, make sure each side has a unique IP
 
-### [...Link to ](url)
+### [Link to IP Configurations...](https://github.com/sophialevasseur/NET-330/wiki/IP-Configurations)
 
 ***
 
