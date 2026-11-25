@@ -99,8 +99,13 @@ _INSERT IMAGE HERE_
 
 ***
 # Connecting Devices: 
-1. Connect devices with cables as required
-2. Configure IP address
+## 1. Connect devices with cables as required
+
+### [Link to Cabling Chart Documentation...](url)
+
+***
+
+## 2. Configure IP address
 * For routers
    * IP addresses on physical interfaces 
 * For Multi-layer Switches (aka routing switches)
@@ -109,7 +114,11 @@ _INSERT IMAGE HERE_
    * IP address on the VLAN interfaces
 * NOTE: Remember, every IP address can only be used once.  For router to router connections, make sure each side has a unique IP
 
-3. On the switches configure VLANS
+### [...Link to ](url)
+
+***
+
+## 3. On the switches configure VLANS
 * On Edge Switches
    * Define VLANs
    * Create some Access Ports for each VLAN
@@ -120,7 +129,11 @@ _INSERT IMAGE HERE_
 * On Multi-Layer Switches
    * Configure Trunk Ports as required
 
-4. Main Campus OSPF
+### [Link to...](url)
+
+***
+
+## 4. Main Campus OSPF
 * Configure OSPF on the Main Campus routers (we will address North and South in Part 2)
 * Use OSPF authentication
 * Add workstations to:
@@ -132,6 +145,10 @@ _INSERT IMAGE HERE_
 * Assign IP addresses from the VLAN to those workstations
 * Confirm OSPF is working by pinging between VLANs
    * NOTE: "sh ip route" will show you the routing tables on the distribution routers.  
+
+### [Link to...](url)
+
+***
 
 # Submission:
 ### Address Table
