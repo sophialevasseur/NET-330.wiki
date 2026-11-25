@@ -129,7 +129,7 @@ _INSERT IMAGE HERE_
 * On Multi-Layer Switches
    * Configure Trunk Ports as required
 
-### [Link to...](url)
+### [Link to VLAN Configuration on Switches...](https://github.com/sophialevasseur/NET-330/wiki/VLAN-Configuration-on-Switches)
 
 ***
 
