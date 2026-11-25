@@ -24,6 +24,30 @@ write memory
 
 ### Main-Campus-Boarder ❄️ 2911
 ```
+hostname Main-Campus-Border
+interface g0/0
+description to ISP  
+ip address 152.16.10.2 255.255.255.252
+no shutdown
+interface g0/1
+description To Main-Core 
+ip address 172.16.10.1 255.255.255.0
+no shutdown
+```
+
+***
+
+## Multi-Layer Switches
+
+### West Distribution Switch ❄️ 3560 
+
+
+### Central Distribution Switch ❄️ 3560 
+
+
+### East Distribution Switch ❄️ 3560 
+
+
 
 
 
