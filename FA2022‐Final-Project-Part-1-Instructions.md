@@ -101,7 +101,7 @@ _INSERT IMAGE HERE_
 # Connecting Devices: 
 ## 1. Connect devices with cables as required
 
-### [Link to Cabling Chart Documentation...](url)
+### [Link to Cabling Chart Documentation...](https://github.com/sophialevasseur/NET-330/wiki/Cabling-Chart)
 
 ***
 
