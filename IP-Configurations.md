@@ -83,7 +83,6 @@ name Counseling
 exit
 interface vlan 10
 ip address 172.16.10.3 255.255.255.0
-ip ospf message-digest-key 1 md5 Ch@mpl@in
 no shutdown
 interface vlan 60
 ip address 172.16.12.1 255.255.255.0
@@ -117,7 +116,6 @@ name Health-Records
 exit
 interface vlan 10
 ip address 172.16.10.2 255.255.255.0
-ip ospf message-digest-key 1 md5 Ch@mpl@in
 no shutdown
 interface vlan 20
 ip address 172.16.0.1 255.255.252.0
