@@ -1,9 +1,20 @@
 ## [Main Doc](https://github.com/sophialevasseur/NET-330/wiki/FA2022%E2%80%90Final-Project-Part-1-Instructions)
-
+ 
 # IP Configurations 
 
 ## Routers
-### ISP-Router ❄️ 2911
+❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️
+
+* `description to RouterNAME`
+   * **COMMAND DESCRIPTION**
+
+* `interface loopback 0`
+   * **COMMAND DESCRIPTION**
+
+### ISP-Router ☃️ 2911
+* Router IP Address: 
+   * 152.16.10.1 
+
 ```
 enable
 conf t
@@ -22,8 +33,13 @@ write memory
 
 ***
 
-### Main-Campus-Boarder ❄️ 2911
+### Main-Campus-Boarder ☃️ 2911
+* Router IP Address
+   * 152.16.10.2
+
 ```
+enable
+conf t
 hostname Main-Campus-Border
 interface g0/0
 description to ISP  
@@ -33,21 +49,128 @@ interface g0/1
 description To Main-Core 
 ip address 172.16.10.1 255.255.255.0
 no shutdown
+write memory
 ```
 
 ***
 
 ## Multi-Layer Switches
-
-### West Distribution Switch ❄️ 3560 
-
-
-### Central Distribution Switch ❄️ 3560 
-
-
-### East Distribution Switch ❄️ 3560 
+❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️
+* `ip routing`
+   * Turns on layer 3 routing on multi-layer switches
+   * VLAN interfaces can't route between devices without ip routing configured
+* `vtp mode transparent`
+   * **COMMAND DESCRIPTION**
 
 
+### West Distribution Switch ☃️ 3560 
+```
+enable
+conf t
+hostname Main-West-Distribution
+ip routing
+vtp mode transparent
+vlan 10
+name Backbone
+vlan 20
+name Clinic
+vlan 30
+name Guest
+vlan 40
+name Building-Control
+vlan 60
+name Counseling
+exit
+interface vlan 10
+ip address 172.16.10.3 255.255.255.0
+ip ospf message-digest-key 1 md5 Ch@mpl@in
+no shutdown
+interface vlan 60
+ip address 172.16.12.1 255.255.255.0
+no shutdown
+write memory
+```
+
+*** 
+
+### Central Distribution Switch ☃️ 3560 
+```
+enable
+conf t
+hostname Main-Central-Distribution
+ip routing
+vtp mode transparent
+vlan 10
+name Backbone
+vlan 20
+name Clinic
+vlan 30
+name Guest
+vlan 40
+name Building-Control
+vlan 70
+name Production
+vlan 80
+name Development
+vlan 90
+name Health-Records
+exit
+interface vlan 10
+ip address 172.16.10.2 255.255.255.0
+ip ospf message-digest-key 1 md5 Ch@mpl@in
+no shutdown
+interface vlan 20
+ip address 172.16.0.1 255.255.252.0
+no shutdown
+interface vlan 30
+ip address 172.16.4.1 255.255.252.0
+no shutdown
+interface vlan 40
+ip address 172.16.8.1 255.255.254.0
+no shutdown
+interface vlan 70
+ip address 172.16.13.1 255.255.255.0
+no shutdown
+interface vlan 80
+ip address 172.16.14.1 255.255.255.0
+no shutdown
+interface vlan 90
+ip address 172.16.15.1 255.255.255.0
+no shutdown
+write memory
+```
+
+***
+
+### East Distribution Switch ☃️ 3560 
+```
+enable
+conf t
+hostname Main-East-Distribution
+ip routing
+vtp mode transparent
+vlan 10
+name Backbone
+vlan 20
+name Clinic
+vlan 30
+name Guest
+vlan 40
+name Building-Control
+vlan 50
+name Psych
+no shutdown
+interface vlan 10
+ip address 172.16.10.4 255.255.255.0
+no shutdown
+interface vlan 50
+ip address 172.16.11.1 255.255.255.0
+no shutdown
+write memory
+```
+
+# Lab Checks
+❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️
 
 
 
