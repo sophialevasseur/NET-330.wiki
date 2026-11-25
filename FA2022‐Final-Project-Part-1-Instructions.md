@@ -146,7 +146,7 @@ _INSERT IMAGE HERE_
 * Confirm OSPF is working by pinging between VLANs
    * NOTE: "sh ip route" will show you the routing tables on the distribution routers.  
 
-### [Link to...](url)
+### [Link to OSPF Configuration on Main Campus...](https://github.com/sophialevasseur/NET-330/wiki/OSPF-Configuration-on-Main-Campus)
 
 ***
 
