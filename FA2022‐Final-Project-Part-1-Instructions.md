@@ -89,13 +89,9 @@ The Private Addressing space of 172.16.0.0/16 will be used for all internal VLAN
 * ISP Router (Cisco 2911)
 
 When complete, your network should look something like this (note that the ISP router is missing from the image):
-### Example Image: 
-<img width="509" height="379" alt="image" src="https://github.com/user-attachments/assets/e2e6537e-aa7f-4755-b211-f7948aaf1f46" />
 
-***
-
-### My Image: 
-_INSERT IMAGE HERE_
+### My Network: 
+<img width="689" height="473" alt="image" src="https://github.com/user-attachments/assets/5e8a2248-ec95-4edb-b56c-2a81c687d554" />
 
 ***
 # Connecting Devices: 
