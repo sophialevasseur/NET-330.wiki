@@ -5,11 +5,11 @@
 ## Routers
 ❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️
 
-* `description to RouterNAME`
-   * **COMMAND DESCRIPTION**
+* `description to location`
+   * This command creates a label that will help you identify the connection later.
 
-* `interface loopback 0`
-   * **COMMAND DESCRIPTION**
+* `interface loopback #`
+   * This command creates or enters configuration mode for virtual loopback interface # (whatever number that may be).
 
 ### ISP-Router ☃️ 2911
 * Router IP Address: 
