@@ -138,10 +138,108 @@ write memory
 <img width="189" height="269" alt="image" src="https://github.com/user-attachments/assets/1eacca84-e2ad-4328-a878-a2b65cb5228b" />
 
 ***
-### 2. On the server...
+### 2. On the server navigate to Services > DHCP > On
+<img width="515" height="205" alt="image" src="https://github.com/user-attachments/assets/9bb553ef-69cc-4998-9a96-d2b02d764011" />
 
+### 3. Add VLANs to the server pool with backbone set as the default serverpool
+<img width="518" height="509" alt="image" src="https://github.com/user-attachments/assets/4aad237f-1526-484b-a63e-5843eee12c97" />
 
+### 4. Add the helper addresses on the Distribution Switches
+**Main Central Distribution Switch**:
 
+```
+enable 
+conf t
+interface vlan 20
+ip helper-address 172.16.13.2
+interface vlan 30
+ip helper-address 172.16.13.2
+interface vlan 40
+ip helper-address 172.16.13.2
+interface vlan 80
+ip helper-address 172.16.13.2
+interface vlan 90
+ip helper-address 172.16.13.2
+end
+write memory
+```
+<img width="359" height="212" alt="image" src="https://github.com/user-attachments/assets/3553916b-e64b-4e21-942b-4a551fb5414b" />
+
+***
+
+**Main West Distribution Switch**:
+
+```
+enable
+conf t
+interface vlan 60
+ip helper-address 172.16.13.2
+end
+write memory
+```
+<img width="360" height="163" alt="image" src="https://github.com/user-attachments/assets/045a8dfd-1f92-4340-93b2-e95dadb138f2" />
+
+**Main East Distribution Switch**:
+
+```
+enable
+conf t
+interface vlan 50
+ip helper-address 172.16.13.2
+end
+write memory
+```
+<img width="361" height="146" alt="image" src="https://github.com/user-attachments/assets/bda0a5ec-51ed-4a69-8314-47e3d528e683" />
+
+### 5. Switch the PCs on the Main hospital network to DHCP by opening Desktop > IP Configuration > DHCP
+<img width="307" height="182" alt="image" src="https://github.com/user-attachments/assets/012afaa5-9828-4cad-978a-bf8f972d0ad6" />
+
+# North and South DHCP: 
+### 1. Add a server to North-Edge named North DHCP Server, and give it proper IP address, subnet mask, and gateway address. (REPEAT FOR SOUTH)
+<img width="335" height="192" alt="image" src="https://github.com/user-attachments/assets/41c8fd75-b527-4785-b77b-8a6acc7945cc" />
+
+### 2. Starting on North server go to Services > DHCP > On. (REPEAT FOR SOUTH)
+<img width="401" height="146" alt="image" src="https://github.com/user-attachments/assets/37d6ec63-58df-43a6-ac2b-4febfb98fd46" />
+
+*** 
+<img width="430" height="164" alt="image" src="https://github.com/user-attachments/assets/7be551a9-9fd3-4184-a0b7-5d7477ece56d" />
+
+***
+
+### 3. Create a server pool for Clinic and Guest (REPEAT FOR SOUTH):
+<img width="526" height="329" alt="image" src="https://github.com/user-attachments/assets/64d322cf-6448-4c6c-a0a1-9706e809644f" />
+
+***
+<img width="529" height="339" alt="image" src="https://github.com/user-attachments/assets/5e68a9a2-4817-43a9-9940-3716255b7df1" />
+
+***
+
+### 4. Add helper addresses to North and South distribution: 
+* **North**
+```
+enable
+conf t
+interface vlan 220
+ip helper-address 172.16.19.2
+end
+write memory
+```
+<img width="320" height="131" alt="image" src="https://github.com/user-attachments/assets/16a523e8-1655-4853-a704-2421d06abcdd" />
+
+***
+
+* **South**
+```
+enable
+conf t
+interface vlan 120
+ip helper-address 172.16.16.2
+end
+write memory
+```
+<img width="347" height="138" alt="image" src="https://github.com/user-attachments/assets/7de2e878-6f48-4228-9bc4-e03c79a0a95f" />
+
+***
 
 
 
