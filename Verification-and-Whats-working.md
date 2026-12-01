@@ -51,5 +51,3 @@ show ip interface brief
 <img width="310" height="143" alt="image" src="https://github.com/user-attachments/assets/a96bc0dd-b2ea-48ee-baae-19141e829746" />
 
 ***
-
-### Packet Tracer File
