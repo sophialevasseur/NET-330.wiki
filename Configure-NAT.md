@@ -33,4 +33,16 @@ write memory
 <img width="433" height="179" alt="image" src="https://github.com/user-attachments/assets/998eadef-5eb5-4c8a-afcb-8b0a12649115" />
 
 
+# Checks
+### Main border:
+<img width="416" height="144" alt="image" src="https://github.com/user-attachments/assets/daa4f197-bd1a-4c70-bff7-0276e56bc005" />
+
+***
+
+### ISP:
+<img width="366" height="121" alt="image" src="https://github.com/user-attachments/assets/8c8a3223-061a-4ab9-9329-809a4feafdcb" />
+
+
+
+
 
