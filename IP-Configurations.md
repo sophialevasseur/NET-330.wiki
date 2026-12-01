@@ -60,8 +60,7 @@ write memory
    * Turns on layer 3 routing on multi-layer switches
    * VLAN interfaces can't route between devices without ip routing configured
 * `vtp mode transparent`
-   * **COMMAND DESCRIPTION**
-
+   * Sets the switch to trunk mode
 
 ### West Distribution Switch ☃️ 3560 
 ```
