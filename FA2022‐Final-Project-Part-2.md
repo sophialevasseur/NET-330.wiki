@@ -22,7 +22,7 @@ At the conclusion of Part 1, you have designed and started configuring the Hospi
    * Workstations must be able to get IPs from proper pool
 * South: same steps as North
 
-### [DHCP Config](url)
+### [DHCP Config](https://github.com/sophialevasseur/NET-330/wiki/DHCP-Config)
 
 ***
 
