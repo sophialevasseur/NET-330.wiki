@@ -8,6 +8,8 @@ At the conclusion of Part 1, you have designed and started configuring the Hospi
 * Configure Static NAT to map public IP's to internal servers
 * Configure PAT to all workstations to communicate on the Internet
 
+<img width="765" height="485" alt="image" src="https://github.com/user-attachments/assets/ece29806-7c33-438d-a457-cbc869d6f42d" />
+
 ## 1. Configure DHCP for Main, North, and South
 * Main: Add a server to the Central-Data Center-Production server VLAN
    * Assign the server an IP address on that VLAN
@@ -59,6 +61,13 @@ At the conclusion of Part 1, you have designed and started configuring the Hospi
 ***
 
 ## 5. If Static NAT and PAT are successful, a North or South workstation should be able to access the web page on the new server using the assigned Public IP address
+
+### North PC reaches web server on main
+<img width="374" height="206" alt="image" src="https://github.com/user-attachments/assets/0338ad18-6f90-4890-89aa-f13fadc46098" />
+
+
+### South PC reaches web server on main
+<img width="331" height="193" alt="image" src="https://github.com/user-attachments/assets/a979abda-83a1-4e88-be4a-5b3abe4db71f" />
 
 
 
