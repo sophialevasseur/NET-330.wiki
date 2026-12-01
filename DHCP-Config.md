@@ -242,6 +242,10 @@ write memory
 ***
 
 
+# Check: 
+### Counseling West can still ping psych east 
+<img width="339" height="228" alt="image" src="https://github.com/user-attachments/assets/0afd3cef-7fa3-4dd8-9b56-a2347cbe63fd" />
+
 
 
 
