@@ -95,7 +95,9 @@ When complete, your network should look something like this (note that the ISP r
 
 ***
 
-### Packet Tracer File
+## [Verification and Whats working](https://github.com/sophialevasseur/NET-330/wiki/Verification-and-Whats-working)
+
+
 
 
 
