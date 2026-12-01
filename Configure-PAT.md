@@ -58,10 +58,3 @@ write memory
 <img width="433" height="276" alt="image" src="https://github.com/user-attachments/assets/d1e35ad3-2cc9-4988-8761-8caa0127c499" />
 
 
-# Final Check
-### North PC reaches web server on main
-<img width="374" height="206" alt="image" src="https://github.com/user-attachments/assets/0338ad18-6f90-4890-89aa-f13fadc46098" />
-
-
-### South PC reaches web server on main
-<img width="331" height="193" alt="image" src="https://github.com/user-attachments/assets/a979abda-83a1-4e88-be4a-5b3abe4db71f" />
