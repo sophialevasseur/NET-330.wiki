@@ -4,6 +4,8 @@
 
 ## Routers
 ❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️
+* For the routers make sure to configure...
+   * IP addresses on interfaces
 
 * `description to location`
    * This command creates a label that will help you identify the connection later.
@@ -55,7 +57,11 @@ write memory
 ***
 
 ## Multi-Layer Switches
-❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️
+❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️\
+* For multi-layer switches 
+   * Define the VLANS
+   * Set IP addresses on the VLAN interfaces
+
 * `ip routing`
    * Turns on layer 3 routing on multi-layer switches
    * VLAN interfaces can't route between devices without ip routing configured
@@ -165,10 +171,6 @@ ip address 172.16.11.1 255.255.255.0
 no shutdown
 write memory
 ```
-
-# Lab Checks
-❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️
-
 
 
 
