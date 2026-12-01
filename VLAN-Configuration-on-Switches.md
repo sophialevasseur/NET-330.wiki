@@ -4,6 +4,10 @@
 
 ## Edge Switches
 ❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️
+* On the Edge switches we will be...
+   * Defining the VLANs
+   * Creating Access Ports for each VLAN
+   * Configuring trunk ports for the port connecting to the Distribution Router
 
 ### Main-West-Edge ☃️ 2960
 ```
@@ -95,9 +99,11 @@ end
 write memory
 ```
 
-
 ## Core Switch
 ❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️
+* On the core switches we will be configuring...
+   * Define VLANs
+   * Configure Trunk Ports as required
 
 ### Main-Core ☃️ 2960
 ```
@@ -128,8 +134,11 @@ write memory
 
 ## Multi-layer switches
 ❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️
+* On the multi-layer switches we will be configuring...
+   * Configure Trunk Ports as required
+
 * `switchport trunk encapsulation dot1q`
-   * **DESCRIPTION OF COMMAND**
+   *  Command sets a Cisco switch interface to use IEEE 802.1Q VLAN tagging on trunk links.
 
 ### Main-West-Distribution ☃️ 3560
 ```
@@ -189,16 +198,4 @@ switchport trunk allowed vlan 20,30,40,50
 end
 no shutdown
 ```
-
-
-
-
-
-
-
-
-
-
-
-
 
