@@ -22,6 +22,8 @@ At the conclusion of Part 1, you have designed and started configuring the Hospi
    * Workstations must be able to get IPs from proper pool
 * South: same steps as North
 
+### [DHCP Config](url)
+
 ***
 
 ## 2. Configure routing through ISP
@@ -35,11 +37,15 @@ At the conclusion of Part 1, you have designed and started configuring the Hospi
    * ip route 0.0.0.0 0.0.0.0 ip-address-of-ISP-router-on-shared-network
 * If correct, should be able to ping public IPs between border routers
 
+### [Configure Routing through ISP](https://github.com/sophialevasseur/NET-330/wiki/Configure-Routing-through-ISP)
+
 ***
 
 ## 3. Configure Static NAT to map Public IPs to internal servers
 * Add another server to Main-Central-Data-Center-Production VLAN and assign appropriate IP address
 * Configure Static NAT on Main Border Router to map a Main Campus IP to the new server
+
+### [Configure NAT](https://github.com/sophialevasseur/NET-330/wiki/Configure-NAT)
 
 ***
 
@@ -47,6 +53,8 @@ At the conclusion of Part 1, you have designed and started configuring the Hospi
 * Configure PAT on the 3 border routers to allow internal private address workstations to access external addresses
 * Hint #1: For access-list, you do not need to include every subnet and can use 172.16.0.0/16 to represent all internal networks
 * Hint #2: Multilayer switches cannot have physical interfaces set as incoming or outgoing interfaces, but their logical interfaces can! You'll want to set your VLAN interfaces for Clinic/Guest/Building Control as incoming, set the public IP for the switch on VLAN 1 (don't forget "no shutdown"), and make the VLAN 1 interface the outgoing one.
+
+### [Configure PAT](https://github.com/sophialevasseur/NET-330/wiki/Configure-PAT)
 
 ***
 
