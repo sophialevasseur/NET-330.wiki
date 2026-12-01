@@ -2,6 +2,15 @@
 
 # Configure OSPF with Authentication
 
+## Router Config
+❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️❄️
+
+* On the routers, make sure to...
+   * Configure OSPF on the Main Campus routers
+   * Use OSPF authentication
+   * Assign IP addresses from the VLAN to those workstations
+   * Confirm OSPF is working by pinging between VLANs
+
 ### Main-Campus-Border ☃️ 
 ```
 enable
